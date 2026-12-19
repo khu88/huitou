@@ -1,8 +1,19 @@
-# 日期与历史参会政策核验（2026-10-28）
+# 会议日期与历史参会政策
+
+## 2026-12-19 投稿配置复核
+
+[逐会核对清单](submission-review-2026-12-19.md) 记录本批变动和未确认项。下方 10 月段落为历史记录。WWW 的最新配置见 [OpenReview 两次采集对照](www-openreview-deadline-evidence.json) 中的 `rechecks`。
+
+- [WWW 日程](https://www2027.thewebconf.org/important-dates/) 按 AoE 23:59 计算。长文与短文的公开登记配置分别为 2026-10-19 13:00 UTC、11-10 13:00 UTC。两者的独立全文配置无法公开读取，保留官网全文时刻。
+- [Demo 的 Submission 配置](https://api2.openreview.net/invitations?id=ACM.org/TheWebConf/2027/Demos/-/Submission&expired=true) 更新为 11 月 17 日 13:00 UTC，较官网晚 61 分钟。下方旧配置不再使用。
+- [教程提案配置](https://api2.openreview.net/invitations?id=ACM.org/TheWebConf/2027/Tutorial_Proposals/-/Submission) 的截止时间为 2027 年 1 月 5 日 10:59 UTC，即北京时间 18:59，较官网早一小时。请按更早的时间准备。
+- 按 `duedate` 记录提交截止，另留 `expdate` 供审计。历史参会政策仍采用 2023–2025 年窗口，本批无全量政策重核。
+
+## 2026-10-28 历史核验记录
 
 主数据为 `revision-dates-attendance.json`。本轮只新增研究证据文件，未更改既有会议源数据或界面代码。数据交由主 Agent 合并。
 
-## WWW 的重要纠正
+### 当时记录的 WWW 日期
 
 - 2027 年主会是 5 月 12–14 日，整体活动是 5 月 10–14 日；前两日为 Workshops / Tutorials / Web4All。
 - Research Long Paper 与 Short Paper 是两个 OpenReview 子入口。Industry 使用同一组 Long / Short 入口并勾选 Industry Paper，并非独立投稿系统。
@@ -12,7 +23,7 @@
 - `expdate` 是 invitation 失效时间，本轮均未当作正式投稿截止。原始提取见 `www-openreview-deadline-evidence.json`。
 - 2026 是不同届次：主会 7 月 1–3 日，整体 6 月 29 日至 7 月 3 日，且官方已从 Dubai 线下计划改为全线上；不能与 2027 Dublin 混用。
 
-## 历史政策口径
+### 历史政策口径
 
 覆盖现有 12 场详细会议的 2023、2024、2025 年，共 36 条。30 条有足够官方政策或无届次证据，6 条明确标记未知。未知项是 AAAI 2023、NeurIPS 2023/2024、ICLR 2024/2025、WWW 2025。
 

@@ -55,5 +55,78 @@
         }
       ]
     }
+  ],
+  "rechecks": [
+    {
+      "asOf": "2026-12-19",
+      "scope": "OpenReview 公开投稿配置。Submission 对长短文是摘要登记，对 Demo、博士生论坛和教程是提交截止。未公开的 Full_Submission 不以 expdate 或页面文案替代。",
+      "records": [
+        {
+          "url": "https://api2.openreview.net/invitations?id=ACM.org/TheWebConf/2027/Conference_Long_Papers/-/Submission&expired=true",
+          "status": null,
+          "results": [
+            {
+              "id": "ACM.org/TheWebConf/2027/Conference_Long_Papers/-/Submission",
+              "expdate": "2026-10-19T13:30:00+00:00",
+              "duedate": "2026-10-19T13:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "url": "https://api2.openreview.net/invitations?id=ACM.org/TheWebConf/2027/Conference_Short_Papers/-/Submission&expired=true",
+          "status": null,
+          "results": [
+            {
+              "id": "ACM.org/TheWebConf/2027/Conference_Short_Papers/-/Submission",
+              "expdate": "2026-11-10T13:30:00+00:00",
+              "duedate": "2026-11-10T13:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "url": "https://api2.openreview.net/invitations?id=ACM.org/TheWebConf/2027/Demos/-/Submission&expired=true",
+          "status": null,
+          "results": [
+            {
+              "id": "ACM.org/TheWebConf/2027/Demos/-/Submission",
+              "expdate": "2026-11-17T13:30:00+00:00",
+              "duedate": "2026-11-17T13:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "url": "https://api2.openreview.net/invitations?id=ACM.org/TheWebConf/2027/PhD_Symposium/-/Submission&expired=true",
+          "status": null,
+          "results": [
+            {
+              "id": "ACM.org/TheWebConf/2027/PhD_Symposium/-/Submission",
+              "expdate": "2027-01-07T12:29:00+00:00",
+              "duedate": "2027-01-07T11:59:00+00:00"
+            }
+          ]
+        },
+        {
+          "url": "https://api2.openreview.net/invitations?id=ACM.org/TheWebConf/2027/Tutorial_Proposals/-/Submission&expired=true",
+          "status": null,
+          "results": [
+            {
+              "id": "ACM.org/TheWebConf/2027/Tutorial_Proposals/-/Submission",
+              "expdate": "2027-01-05T11:29:00+00:00",
+              "duedate": "2027-01-05T10:59:00+00:00"
+            }
+          ]
+        }
+      ],
+      "unavailable": [
+        {
+          "url": "https://api2.openreview.net/invitations?id=ACM.org/TheWebConf/2027/Conference_Long_Papers/-/Full_Submission",
+          "reason": "公开查询无记录，直接查询无权限"
+        },
+        {
+          "url": "https://api2.openreview.net/invitations?id=ACM.org/TheWebConf/2027/Conference_Short_Papers/-/Full_Submission",
+          "reason": "公开查询无记录，直接查询无权限"
+        }
+      ]
+    }
   ]
 }

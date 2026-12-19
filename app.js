@@ -98,7 +98,7 @@
     if (!data) return;
     if(state.view==='favorites'&&!signedIn()&&window.ConfPortal.isConnected()!==null)state.view='account';
     persistState(); renderMetrics();
-    const names = {explore:['会议探索','下一篇，投向哪里<span>？</span>','从一个好问题出发，找到值得抵达的会议。','探索会议'],favorites:['我的收藏','留给好想法的，下一站。','收藏心仪的会议，把研究节奏掌握在自己手里。','收藏的会议'],calendar:['截止日历','把下一站，放进日程。','摘要与全文各有节点，为充分准备留出时间。','投稿日历'],relax:['研究者解压室','先别卷，敲一下。','好论文值得努力，你也值得休息。',''],wechat:['微信助手','在微信里，问问下一站。','查会议、存收藏、设截止提醒。会投也可以陪你在聊天里安排研究节奏。',''],account:['用户中心','你的研究，有个专属空间。','管理账号，保存收藏，也记住每一点小小的进展。',''],services:['服务与合作','有问题，来信聊聊。','API、论文、AI 服务，以及使用反馈与建议。',''],settings:['设置','舒服一点，才看得更远。','主题、字号、时区与声音，按你的习惯来。','']};
+    const names = {explore:['会议探索','下一篇，投向哪里<span>？</span>','从一个好问题出发，找到值得抵达的会议。','探索会议'],favorites:['我的收藏','留给好想法的，下一站。','收藏心仪的会议，把研究节奏掌握在自己手里。','收藏的会议'],calendar:['截止日历','把下一站，放进日程。','摘要与全文各有节点，为充分准备留出时间。','投稿日历'],relax:['研究者解压室','先别卷，敲一下。','好论文值得努力，你也值得休息。',''],wechat:['微信助手','在微信里，问问下一站。','查会议、存收藏、设截止提醒。会投也可以陪你在聊天里安排研究节奏。',''],account:['用户中心','你的研究，有个专属空间。','管理账号，保存收藏，也记住每一点小小的进展。',''],services:['服务与合作','有什么可以帮你？','API 中转与售后、论文润色、成品号与会员代充、Claude 美区远程部署。',''],settings:['设置','舒服一点，才看得更远。','主题、字号、时区与声音，按你的习惯来。','']};
     const ns = names[state.view];
     $('#breadcrumb-view').textContent=ns[0]; $('#page-title').innerHTML=ns[1]; $('#page-subtitle').textContent=ns[2]; $('#list-title').textContent=ns[3];
     $$('.nav-item').forEach(b => b.classList.toggle('active',b.dataset.view === state.view));

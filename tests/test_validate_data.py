@@ -29,6 +29,41 @@ def fixture():
             'conferences': [{'id': 'example', 'rank': 'N', 'rankings': rankings}]}
 
 
+class SubmissionSnapshotTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        data = json.loads((ROOT / 'data/conferences.json').read_text())
+        cls.rows = {row['id']: row['detail'] for row in data['conferences']}
+
+    def test_www_system_deadlines_match_recorded_invitations(self):
+        archive = json.loads((ROOT / 'research/www-openreview-deadline-evidence.json').read_text())
+        before = next(r for r in archive['records'] if r['group'].endswith('/Demos'))
+        self.assertEqual(before['sources'][0]['record']['duedate_iso'], '2026-11-15T21:00:00+00:00')
+        records = {inv['id']: inv for rec in archive['rechecks'][-1]['records'] for inv in rec['results']}
+        for track in self.rows['www']['tracks']:
+            group = (track.get('submissionUrl') or '').partition('?id=')[2]
+            invitation = records.get(group + '/-/Submission')
+            if invitation:
+                field = 'abstractDeadline' if 'Conference_' in group else 'fullDeadline'
+                self.assertEqual(track[field].replace('Z', '+00:00'), invitation['duedate'])
+                self.assertNotEqual(invitation['duedate'], invitation['expdate'])
+        self.assertEqual(len(records), 5)
+
+    def test_verified_dates_do_not_gain_an_invented_hour(self):
+        for cid in ('ets', 'fscd', 'smi'):
+            track = next(t for t in self.rows[cid]['tracks'] if t['primary'])
+            self.assertTrue(track['fullDeadlineDate'])
+            self.assertIsNone(track.get('fullDeadline'))
+        cancelled = next(t for t in self.rows['ches']['tracks'] if t['name'].endswith('Issue 4'))
+        self.assertFalse(cancelled.get('fullDeadline') or cancelled.get('fullDeadlineDate'))
+
+    def test_rolling_review_commitment_is_separate_from_new_submission(self):
+        acl = next(t for t in self.rows['acl']['tracks'] if t['primary'])
+        self.assertEqual(acl['fullDeadline'], '2027-01-04T23:59:00-12:00')
+        self.assertEqual(acl['commitmentDeadline'], '2027-03-15T23:59:00-12:00')
+        self.assertEqual(acl['note'].count(acl['commitmentDeadline']), 1)
+
+
 class RankingValidationTests(unittest.TestCase):
     def test_verified_external_rank_is_independent_of_ccf_rank(self):
         data = fixture()

@@ -17,7 +17,7 @@ def normalized_detail(raw):
     event = d.setdefault('event', {})
     event['source'] = event.get('source') or event.get('sourceUrl')
     event['additionalLocations'] = event.get('satellites', event.get('additionalLocations', []))
-    if event.get('note'):
+    if event.get('note') and event['note'] not in d.get('notes', []):
         d.setdefault('notes', []).append(event['note'])
     for track in d.get('tracks', []):
         track['fullDeadline'] = track.pop('paperDeadline', track.get('fullDeadline'))
@@ -30,7 +30,10 @@ def normalized_detail(raw):
         if 'AoE' in (track.get('timezone') or ''):
             track['timezone'] = 'AoE (UTC−12)'
         track.setdefault('sources', [track['cfpUrl']] if track.get('cfpUrl') else [])
-        if track.get('commitmentDeadline'):
+        if (track.get('cfpUrl') and not track.get('submissionInfoUrl')
+                and track['cfpUrl'] != track.get('submissionUrl')):
+            track['submissionInfoUrl'] = track['cfpUrl']
+        if track.get('commitmentDeadline') and track['commitmentDeadline'] not in (track.get('note') or ''):
             # Keep this separate from the new-paper deadline; display explicitly.
             track['note'] = (track.get('note') or '') + ' Commitment 截止：' + track['commitmentDeadline']
     d['acceptance'] = d.pop('acceptanceHistory', d.get('acceptance', []))
@@ -75,7 +78,7 @@ def build():
             c['detail'] = normalized_detail(raw)
             c['officialUrl'] = raw['officialUrl']
             if raw['acronym'] == 'NeurIPS':
-                c['aliases'] = list(set(c.get('aliases', []) + ['NeurIPS', 'NIPS']))
+                c['aliases'] = list(dict.fromkeys(c.get('aliases', []) + ['NeurIPS', 'NIPS']))
                 c['acronym'] = 'NeurIPS'
     def match(acronym):
         target = aliases.get(acronym.lower(), acronym.lower())
@@ -115,6 +118,8 @@ def build():
     expanded_ids = set()
     for filename in sorted((ROOT / 'research' / 'expanded-details').glob('*.json')):
         shard = json.loads(filename.read_text())
+        # An edition recheck can be more recent than the underlying CCF directory.
+        catalog['asOf'] = max(catalog['asOf'], shard.get('asOf', catalog['asOf']))
         for entry in shard.get('conferences', []):
             cid = entry['id']
             if cid in expanded_ids:

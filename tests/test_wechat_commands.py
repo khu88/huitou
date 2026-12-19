@@ -45,11 +45,11 @@ class WechatCommandTests(unittest.TestCase):
         self.assertIn('2026-11-10T23:59:00-12:00', result)
         self.assertIn('剩余', result)
         self.assertIn('openreview.net', result)
-        self.assertIn('2026-10-28', result)
+        self.assertIn('2026-12-19', result)
 
     def test_www_conflicts_preserve_portal_and_cfp_distinction(self):
         result = self.run_command('WWW 第4轨 截止')['text']
-        self.assertIn('2026-11-15T21:00:00Z', result)
+        self.assertIn('2026-11-17T13:00:00Z', result)
         self.assertIn('冲突', result)
         self.assertIn('expdate', result)
         self.assertIn('投稿系统', result)

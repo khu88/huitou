@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-10-28",
+  "asOf": "2026-12-19",
   "conferences": [
     {
       "id": "stoc",
@@ -22,17 +22,19 @@
             "timezone": "AoE (UTC−12)",
             "submissionUrl": "https://stoc27.hotcrp.com/",
             "template": {
-              "url": "http://www.acm.org/publications/proceedings-template",
+              "url": "https://www.acm.org/publications/proceedings-template",
               "year": 2027,
               "status": "current",
               "note": "该届官方投稿说明直接链接的模板。"
             },
             "cfpUrl": "https://acm-stoc.org/stoc2027/stoc2027-cfp.html",
             "sources": [
-              "https://acm-stoc.org/stoc2027/stoc2027-cfp.html"
+              "https://acm-stoc.org/stoc2027/stoc2027-cfp.html",
+              "https://stoc27.hotcrp.com/deadlines"
             ],
             "note": "",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://acm-stoc.org/stoc2027/stoc2027-cfp.html"
           }
         ],
         "acceptance": [
@@ -99,7 +101,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "主会 6 月 6–10 日；AI Day 为 6 月 11 日。"
         ],
@@ -111,11 +113,15 @@
           {
             "url": "https://acm-stoc.org/stoc2027/stoc2027-cfp.html",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://stoc27.hotcrp.com/deadlines",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -125,6 +131,10 @@
           {
             "url": "https://acm-stoc.org/stoc2027/stoc2027-cfp.html",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://stoc27.hotcrp.com/deadlines",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -155,7 +165,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/stoc.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "核对该届 HotCRP 公布的最终全文截止时间，折算后与原记录相符。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -165,7 +175,8 @@
             ],
             "note": "Public source retrieval failed: HTTPError: HTTP Error 403: Forbidden. Counts remain unknown; failure does not show that statistics were not published."
           }
-        }
+        },
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -191,10 +202,12 @@
             "template": null,
             "cfpUrl": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/",
             "sources": [
-              "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/"
+              "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/",
+              "https://soda27.hotcrp.com/deadlines"
             ],
             "note": "官方列明排版要求，尚未核验独立模板下载链接。",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/"
           }
         ],
         "acceptance": [
@@ -261,7 +274,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
@@ -271,11 +284,15 @@
           {
             "url": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://soda27.hotcrp.com/deadlines",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -285,6 +302,10 @@
           {
             "url": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://soda27.hotcrp.com/deadlines",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -321,7 +342,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/soda.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "核对该届 HotCRP 公布的最终全文截止时间，折算后与原记录相符。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -347,7 +368,8 @@
             ],
             "note": "Public source retrieval failed: HTTPError: HTTP Error 403: Forbidden. Counts remain unknown; failure does not show that statistics were not published."
           }
-        }
+        },
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -369,13 +391,24 @@
             "abstractDeadline": null,
             "fullDeadline": "2027-01-20T23:59:00-12:00",
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": null,
-            "template": null,
+            "submissionUrl": "https://cav2027.hotcrp.com/",
+            "template": {
+              "url": "https://link.springer.com/series/558/information-for-authors-and-editors",
+              "year": 2027,
+              "status": "current",
+              "note": "本届指定 LNCS 格式，分类页数要求见 Submission Instructions。"
+            },
             "cfpUrl": "https://conferences.i-cav.org/2027/cfp/",
             "sources": [
-              "https://conferences.i-cav.org/2027/cfp/"
+              "https://conferences.i-cav.org/2027/cfp/",
+              {
+                "url": "https://cav2027.hotcrp.com/",
+                "label": "本届投稿系统"
+              },
+              "https://cav2027.hotcrp.com/deadlines",
+              "https://conferences.i-cav.org/2027/submission-instructions/"
             ],
-            "note": "官方要求 LNCS 格式；HotCRP 投稿链接尚待公布。",
+            "note": "无单独摘要截止。每稿须有一名资深作者担任候补审稿人，例外条件见投稿说明。",
             "primary": true
           },
           {
@@ -383,13 +416,24 @@
             "abstractDeadline": null,
             "fullDeadline": "2027-01-20T23:59:00-12:00",
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": null,
-            "template": null,
+            "submissionUrl": "https://cav2027.hotcrp.com/",
+            "template": {
+              "url": "https://link.springer.com/series/558/information-for-authors-and-editors",
+              "year": 2027,
+              "status": "current",
+              "note": "本届指定 LNCS 格式，分类页数要求见 Submission Instructions。"
+            },
             "cfpUrl": "https://conferences.i-cav.org/2027/cfp/",
             "sources": [
-              "https://conferences.i-cav.org/2027/cfp/"
+              "https://conferences.i-cav.org/2027/cfp/",
+              {
+                "url": "https://cav2027.hotcrp.com/",
+                "label": "本届投稿系统"
+              },
+              "https://cav2027.hotcrp.com/deadlines",
+              "https://conferences.i-cav.org/2027/submission-instructions/"
             ],
-            "note": "官方要求 LNCS 格式；HotCRP 投稿链接尚待公布。",
+            "note": "无单独摘要截止。每稿须有一名资深作者担任候补审稿人，例外条件见投稿说明。",
             "primary": false
           },
           {
@@ -397,13 +441,24 @@
             "abstractDeadline": null,
             "fullDeadline": "2027-01-20T23:59:00-12:00",
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": null,
-            "template": null,
+            "submissionUrl": "https://cav2027.hotcrp.com/",
+            "template": {
+              "url": "https://link.springer.com/series/558/information-for-authors-and-editors",
+              "year": 2027,
+              "status": "current",
+              "note": "本届指定 LNCS 格式，分类页数要求见 Submission Instructions。"
+            },
             "cfpUrl": "https://conferences.i-cav.org/2027/cfp/",
             "sources": [
-              "https://conferences.i-cav.org/2027/cfp/"
+              "https://conferences.i-cav.org/2027/cfp/",
+              {
+                "url": "https://cav2027.hotcrp.com/",
+                "label": "本届投稿系统"
+              },
+              "https://cav2027.hotcrp.com/deadlines",
+              "https://conferences.i-cav.org/2027/submission-instructions/"
             ],
-            "note": "官方要求 LNCS 格式；HotCRP 投稿链接尚待公布。",
+            "note": "无单独摘要截止。每稿须有一名资深作者担任候补审稿人，例外条件见投稿说明。",
             "primary": false
           }
         ],
@@ -483,7 +538,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "主会 7 月 21–23 日；含 workshops 的总会期为 7 月 19–23 日。"
         ],
@@ -495,11 +550,19 @@
           {
             "url": "https://conferences.i-cav.org/2027/cfp/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://conferences.i-cav.org/2027/submission-instructions/",
+            "label": "本届会期与投稿依据"
+          },
+          {
+            "url": "https://cav2027.hotcrp.com/deadlines",
+            "label": "本届会期与投稿依据"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -509,19 +572,26 @@
           {
             "url": "https://conferences.i-cav.org/2027/cfp/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://conferences.i-cav.org/2027/submission-instructions/",
+            "label": "本轮核对 · CAV 2027"
+          },
+          {
+            "url": "https://cav2027.hotcrp.com/deadlines",
+            "label": "本轮核对 · CAV 2027"
           }
         ],
         "missingFields": [
           "allTracksCoverage",
           "attendance2023-2025",
-          "curatedPapers2025",
-          "templates"
+          "curatedPapers2025"
         ],
         "fieldChecks": {
           "edition": "verified",
           "event": "verified",
           "tracks": "partial",
-          "templates": "not-checked",
+          "templates": "verified",
           "acceptance2023-2025": "verified",
           "attendance2023-2025": "partial",
           "curatedPapers2025": "partial"
@@ -539,7 +609,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/cav.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "三类稿件的投稿站与作者指南均为 1 月 20 日 23:59 AoE，无独立摘要截止。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -623,10 +693,12 @@
             "template": null,
             "cfpUrl": "https://sanjeevkhanna.org/FOCS2026_CFP.html",
             "sources": [
-              "https://sanjeevkhanna.org/FOCS2026_CFP.html"
+              "https://sanjeevkhanna.org/FOCS2026_CFP.html",
+              "https://focs26.hotcrp.com/deadlines"
             ],
             "note": "",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://sanjeevkhanna.org/FOCS2026_CFP.html"
           }
         ],
         "acceptance": [
@@ -778,22 +850,30 @@
           ],
           "selectionNote": "Includes all three Best Paper and both Machtey Best Student Paper co-winners listed by the official 2025 awards page. Author preprints checked by title/authors; these are preprint links, not guaranteed final proceedings versions. No supplemental Oral/Spotlight papers added."
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://sanjeevkhanna.org/FOCS2026_CFP.html",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://focs26.hotcrp.com/deadlines",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://sanjeevkhanna.org/FOCS2026_CFP.html",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://focs26.hotcrp.com/deadlines",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -820,7 +900,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/focs.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "核对该届 HotCRP 公布的最终全文截止时间，折算后与原记录相符。",
         "historyChecks": {
           "acceptance2024": {
             "checkedAt": "2026-10-28",
@@ -862,7 +942,8 @@
             ],
             "note": "Checked this statistics/preface source; no main-conference requirement or remote exception for authors could be established. In-person event format or attendance counts do not prove mandatory physical presentation. A dedicated author-policy check is still required."
           }
-        }
+        },
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -884,18 +965,22 @@
             "abstractDeadline": null,
             "fullDeadline": null,
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": null,
+            "submissionUrl": "https://lics27.hotcrp.com/",
             "template": {
               "url": "https://drops.dagstuhl.de/entities/series/LIPIcs",
               "year": 2027,
               "status": "current",
-              "note": "该届官方投稿说明直接链接的模板。"
+              "note": "本届征稿页列出的 LIPIcs 指南。"
             },
             "cfpUrl": "https://lics.siglog.org/lics27/cfp.php",
             "sources": [
-              "https://lics.siglog.org/lics27/cfp.php"
+              "https://lics.siglog.org/lics27/cfp.php",
+              {
+                "url": "https://lics27.hotcrp.com/",
+                "label": "本届投稿系统"
+              }
             ],
-            "note": "官网给出日期与 AoE，但未写钟点；投稿链接待公布。",
+            "note": "题目和短摘要需先提交。官方只列 AoE 日期，HotCRP 尚未列出时刻。初稿 LIPIcs 格式，不含参考文献 22 页。",
             "fullDeadlineDate": "2027-01-21",
             "abstractDeadlineDate": "2027-01-14",
             "primary": true
@@ -965,7 +1050,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
@@ -975,11 +1060,15 @@
           {
             "url": "https://lics.siglog.org/lics27/cfp.php",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://lics27.hotcrp.com/",
+            "label": "本届会期与投稿依据"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -989,6 +1078,10 @@
           {
             "url": "https://lics.siglog.org/lics27/cfp.php",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://lics27.hotcrp.com/",
+            "label": "本轮核对 · LICS 2027"
           }
         ],
         "missingFields": [
@@ -1001,7 +1094,7 @@
           "edition": "verified",
           "event": "verified",
           "tracks": "partial",
-          "templates": "partial",
+          "templates": "verified",
           "acceptance2023-2025": "attempted",
           "attendance2023-2025": "not-checked",
           "curatedPapers2025": "not-checked"
@@ -1019,7 +1112,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/lics.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "对照 HotCRP 届次与 LICS 征稿，核实标题摘要、全文日期和模板。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -1056,8 +1149,8 @@
         "tracks": [
           {
             "name": "Track T — Theory",
-            "abstractDeadline": null,
-            "fullDeadline": "2026-12-02T23:59:00-12:00",
+            "abstractDeadline": "2026-11-25T23:59:59-12:00",
+            "fullDeadline": "2026-12-02T23:59:59-12:00",
             "timezone": "AoE (UTC−12)",
             "submissionUrl": "https://socg27.hotcrp.com/",
             "template": {
@@ -1068,15 +1161,20 @@
             },
             "cfpUrl": "https://cgweek27.computational-geometry.org/contribute",
             "sources": [
-              "https://cgweek27.computational-geometry.org/contribute"
+              "https://cgweek27.computational-geometry.org/contribute",
+              {
+                "url": "https://socg27.hotcrp.com/deadlines",
+                "label": "HotCRP · 报名及提交硬截止"
+              }
             ],
-            "note": "必须先于 2026-11-25 23:59 AoE 注册投稿；官网称 registration，未作为独立摘要截止填入。",
-            "primary": true
+            "note": "11 月 25 日为必需的投稿注册。 系统原时间为注册 Nov 26, 2026, 6:59:59 AM EST、提交 Dec 3, 2026, 6:59:59 AM EST，按 AoE 展示。",
+            "primary": true,
+            "deadlineSourceLabel": "HotCRP 公开截止配置"
           },
           {
             "name": "Track P — Practice",
-            "abstractDeadline": null,
-            "fullDeadline": "2026-12-02T23:59:00-12:00",
+            "abstractDeadline": "2026-11-25T23:59:59-12:00",
+            "fullDeadline": "2026-12-02T23:59:59-12:00",
             "timezone": "AoE (UTC−12)",
             "submissionUrl": "https://socg27.hotcrp.com/",
             "template": {
@@ -1087,10 +1185,15 @@
             },
             "cfpUrl": "https://cgweek27.computational-geometry.org/contribute",
             "sources": [
-              "https://cgweek27.computational-geometry.org/contribute"
+              "https://cgweek27.computational-geometry.org/contribute",
+              {
+                "url": "https://socg27.hotcrp.com/deadlines",
+                "label": "HotCRP · 报名及提交硬截止"
+              }
             ],
-            "note": "必须先于 2026-11-25 23:59 AoE 注册投稿；官网称 registration，未作为独立摘要截止填入。",
-            "primary": false
+            "note": "11 月 25 日为必需的投稿注册。 系统原时间为注册 Nov 26, 2026, 6:59:59 AM EST、提交 Dec 3, 2026, 6:59:59 AM EST，按 AoE 展示。",
+            "primary": false,
+            "deadlineSourceLabel": "HotCRP 公开截止配置"
           }
         ],
         "acceptance": [
@@ -1204,7 +1307,7 @@
           ],
           "selectionNote": "Official 2025 proceedings identify these awards; each paper link was checked against the publisher page. No ordinary accepted papers are relabeled as Oral or Spotlight. Remaining categories and supplemental selections are not fully audited."
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
@@ -1214,11 +1317,15 @@
           {
             "url": "https://cgweek27.computational-geometry.org/contribute",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://socg27.hotcrp.com/deadlines",
+            "label": "本届会期与投稿依据"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -1228,6 +1335,10 @@
           {
             "url": "https://cgweek27.computational-geometry.org/contribute",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://socg27.hotcrp.com/deadlines",
+            "label": "本轮核对 · SOCG 2027"
           }
         ],
         "missingFields": [
@@ -1239,7 +1350,7 @@
           "edition": "verified",
           "event": "verified",
           "tracks": "partial",
-          "templates": "partial",
+          "templates": "verified",
           "acceptance2023-2025": "verified",
           "attendance2023-2025": "partial",
           "curatedPapers2025": "partial"
@@ -1257,7 +1368,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/socg.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "核对本次列出的 HotCRP 注册或投稿时刻。区分首次提交与修订，未列明的时刻不补推。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -1325,10 +1436,10 @@
         "year": 2026,
         "officialUrl": "https://algo-conference.org/2026/esa/",
         "event": {
-          "start": null,
-          "end": null,
+          "start": "2026-08-31",
+          "end": "2026-09-02",
           "location": "L’Aquila, Italy",
-          "source": "https://algo-conference.org/2026/esa/",
+          "source": "https://algo-conference.org/2026/program/",
           "additionalLocations": [],
           "dateText": "ALGO 联合会议周：2026-08-31 至 2026-09-04；ESA 单独日程待核验"
         },
@@ -1352,7 +1463,8 @@
             "note": "",
             "fullDeadlineDate": "2026-04-23",
             "abstractDeadlineDate": "2026-04-21",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://algo-conference.org/2026/esa/"
           },
           {
             "name": "Track E — Engineering and Applications",
@@ -1373,7 +1485,8 @@
             "note": "",
             "fullDeadlineDate": "2026-04-23",
             "abstractDeadlineDate": "2026-04-21",
-            "primary": false
+            "primary": false,
+            "submissionInfoUrl": "https://algo-conference.org/2026/esa/"
           },
           {
             "name": "Track S — Simplicity",
@@ -1394,7 +1507,8 @@
             "note": "",
             "fullDeadlineDate": "2026-04-23",
             "abstractDeadlineDate": "2026-04-21",
-            "primary": false
+            "primary": false,
+            "submissionInfoUrl": "https://algo-conference.org/2026/esa/"
           }
         ],
         "acceptance": [
@@ -1522,8 +1636,10 @@
           ],
           "selectionNote": "Official 2025 proceedings identify these awards; each paper link was checked against the publisher page. No ordinary accepted papers are relabeled as Oral or Spotlight. Remaining categories and supplemental selections are not fully audited."
         },
-        "verifiedDate": "2026-10-28",
-        "notes": [],
+        "verifiedDate": "2026-12-19",
+        "notes": [
+          "按 ALGO 官方日程中标为 ESA Talk 的场次列出。整个 ALGO 联合活动持续至 9 月 4 日。"
+        ],
         "sources": [
           {
             "url": "https://algo-conference.org/2026/esa/",
@@ -1532,11 +1648,15 @@
           {
             "url": "https://algo-conference.org/2026/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://algo-conference.org/2026/program/",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -1546,17 +1666,20 @@
           {
             "url": "https://algo-conference.org/2026/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://algo-conference.org/2026/program/",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
           "allTracksCoverage",
           "attendance2023-2025",
-          "curatedPapers2025",
-          "event"
+          "curatedPapers2025"
         ],
         "fieldChecks": {
           "edition": "verified",
-          "event": "partial",
+          "event": "verified",
           "tracks": "partial",
           "templates": "partial",
           "acceptance2023-2025": "verified",
@@ -1576,7 +1699,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/esa.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "逐日核对 ALGO 日程中的 ESA 报告，复查三轨征稿日期。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -1634,7 +1757,8 @@
             ],
             "note": "Checked this statistics/preface source; no main-conference requirement or remote exception for authors could be established. In-person event format or attendance counts do not prove mandatory physical presentation. A dedicated author-policy check is still required."
           }
-        }
+        },
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -1650,7 +1774,27 @@
           "source": "https://computationalcomplexity.org/",
           "additionalLocations": []
         },
-        "tracks": [],
+        "tracks": [
+          {
+            "name": "Research papers",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": null,
+            "template": {
+              "url": "https://computationalcomplexity.org/Archive/2027/cfp.html",
+              "year": 2027,
+              "status": "current",
+              "note": "本届 Format 段落。初稿单栏，至少 11pt 字号，页边距至少 1 英寸。"
+            },
+            "cfpUrl": "https://computationalcomplexity.org/Archive/2027/cfp.html",
+            "sources": [
+              "https://computationalcomplexity.org/Archive/2027/cfp.html"
+            ],
+            "note": "论文截止后 1 周内另交 25–30 分钟报告视频。官方称投稿系统链接将于 1 月提供。",
+            "primary": true,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-02-05T23:59:00-12:00"
+          }
+        ],
         "acceptance": [
           {
             "year": 2023,
@@ -1727,37 +1871,45 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
-          "官网已公布 2027 会期；当前可访问 CFP 为 2026 届，不将上一届截止日期移用到 2027。"
+          "更新至 CCC 2027 官方征稿。注册网站公布前请从 CFP 核实。"
         ],
         "sources": [
           {
             "url": "https://computationalcomplexity.org/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://computationalcomplexity.org/Archive/2027/cfp.html",
+            "label": "本届会期与投稿依据"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://computationalcomplexity.org/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://computationalcomplexity.org/Archive/2027/cfp.html",
+            "label": "本轮核对 · CCC 2027"
           }
         ],
         "missingFields": [
           "allTracksCoverage",
           "attendance2023-2025",
           "curatedPapers2025",
-          "templates"
+          "专用投稿入口待公布"
         ],
         "fieldChecks": {
           "edition": "verified",
           "event": "verified",
-          "tracks": "not-checked",
-          "templates": "not-checked",
+          "tracks": "partial",
+          "templates": "verified",
           "acceptance2023-2025": "verified",
           "attendance2023-2025": "partial",
           "curatedPapers2025": "partial"
@@ -1780,7 +1932,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/ccc.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "官网与 2027 征稿信息一致，核对注册说明、全文截止、初稿格式与会期。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -1854,7 +2006,67 @@
           "source": "https://icalp.uj.edu.pl/home/",
           "additionalLocations": []
         },
-        "tracks": [],
+        "tracks": [
+          {
+            "name": "Track A — Algorithms, Complexity, and Games",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": null,
+            "template": {
+              "url": "https://2027.icalp.org/track-a/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页指定格式。"
+            },
+            "cfpUrl": "https://2027.icalp.org/track-a/",
+            "sources": [
+              "https://2027.icalp.org/track-a/"
+            ],
+            "note": "单轮匿名审稿。官网提示 HotCRP 网址将在开放投稿前公布。",
+            "primary": true,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "fullDeadlineDate": "2027-02-10"
+          },
+          {
+            "name": "Track B — Round 1",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": null,
+            "template": {
+              "url": "https://2027.icalp.org/track-b/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页指定格式。"
+            },
+            "cfpUrl": "https://2027.icalp.org/track-b/",
+            "sources": [
+              "https://2027.icalp.org/track-b/"
+            ],
+            "note": "同一稿件只能参加 Track B 其中一轮。",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "fullDeadlineDate": "2026-09-15"
+          },
+          {
+            "name": "Track B — Round 2",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": null,
+            "template": {
+              "url": "https://2027.icalp.org/track-b/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页指定格式。"
+            },
+            "cfpUrl": "https://2027.icalp.org/track-b/",
+            "sources": [
+              "https://2027.icalp.org/track-b/"
+            ],
+            "note": "第二轮标为 TBA，勿沿用 Track A 日期。",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null
+          }
+        ],
         "acceptance": [
           {
             "year": 2023,
@@ -1931,37 +2143,53 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
-          "采用官网明确的 2027 Kraków 段落；页面底部仍残留与 2027 不符的 Aarhus / 2026 旧模板文案，未采纳。当前投稿截止与入口尚未在该页核实。"
+          "按 2027 克拉科夫官网的两个分轨分别记录。Track A 单轮，Track B 双轮。"
         ],
         "sources": [
           {
             "url": "https://icalp.uj.edu.pl/home/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://2027.icalp.org/track-a/",
+            "label": "本届会期与投稿依据"
+          },
+          {
+            "url": "https://2027.icalp.org/track-b/",
+            "label": "本届会期与投稿依据"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://icalp.uj.edu.pl/home/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://2027.icalp.org/track-a/",
+            "label": "本轮核对 · ICALP 2027"
+          },
+          {
+            "url": "https://2027.icalp.org/track-b/",
+            "label": "本轮核对 · ICALP 2027"
           }
         ],
         "missingFields": [
           "allTracksCoverage",
           "attendance2023-2025",
           "curatedPapers2025",
-          "templates"
+          "Track B 第二轮日期及 HotCRP 入口待确认"
         ],
         "fieldChecks": {
           "edition": "verified",
           "event": "verified",
-          "tracks": "not-checked",
-          "templates": "not-checked",
+          "tracks": "partial",
+          "templates": "verified",
           "acceptance2023-2025": "verified",
           "attendance2023-2025": "partial",
           "curatedPapers2025": "partial"
@@ -1984,7 +2212,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/icalp.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "核对 Track A 与 Track B 的三组独立征稿及格式要求。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -2078,7 +2306,8 @@
             "note": "",
             "fullDeadlineDate": "2027-02-22",
             "abstractDeadlineDate": "2027-02-15",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://fscd-cade.science.ru.nl/calls/papers-cade"
           },
           {
             "name": "Short papers",
@@ -2099,7 +2328,8 @@
             "note": "",
             "fullDeadlineDate": "2027-02-22",
             "abstractDeadlineDate": "2027-02-15",
-            "primary": false
+            "primary": false,
+            "submissionInfoUrl": "https://fscd-cade.science.ru.nl/calls/papers-cade"
           }
         ],
         "acceptance": [
@@ -2174,7 +2404,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "与 FSCD 合办；此处为 CADE 主会日期，非整个联合会议周。"
         ],
@@ -2186,11 +2416,15 @@
           {
             "url": "https://fscd-cade.science.ru.nl/calls/papers-cade",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences/?conf=cade31",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -2200,6 +2434,10 @@
           {
             "url": "https://fscd-cade.science.ru.nl/calls/papers-cade",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences/?conf=cade31",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -2230,7 +2468,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/cade.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "复查官网 2027 年 2 月 15 日摘要、22 日全文截止及 EasyChair 会场。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -2272,7 +2510,8 @@
             ],
             "note": "Checked this statistics/preface source. No final award-winning titles with verified paper links established here; candidates and ordinary accepted papers are not imported as award/Oral/Spotlight selections. Separate award page checks remain."
           }
-        }
+        },
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -2308,7 +2547,8 @@
             "note": "",
             "fullDeadlineDate": "2026-04-27",
             "abstractDeadlineDate": "2026-04-20",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://confest-2026.github.io/concur/call-for-papers"
           }
         ],
         "acceptance": [
@@ -2387,7 +2627,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
@@ -2397,11 +2637,15 @@
           {
             "url": "https://confest-2026.github.io/concur/call-for-papers",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences?conf=concur2026",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -2411,6 +2655,10 @@
           {
             "url": "https://confest-2026.github.io/concur/call-for-papers",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences?conf=concur2026",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -2440,7 +2688,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/concur.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "复查该届官方征稿页面与投稿入口对应的会议信息。仅保留已确认的历史届次与截止信息。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -2498,7 +2746,8 @@
             ],
             "note": "Checked this statistics/preface source. No final award-winning titles with verified paper links established here; candidates and ordinary accepted papers are not imported as award/Oral/Spotlight selections. Separate award page checks remain."
           }
-        }
+        },
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -2517,7 +2766,7 @@
         "tracks": [
           {
             "name": "Foundations",
-            "abstractDeadline": "2026-10-29T23:59:59-12:00",
+            "abstractDeadline": "2026-11-05T23:59:59-12:00",
             "fullDeadline": "2026-11-05T23:59:59-12:00",
             "timezone": "AoE (UTC−12)",
             "submissionUrl": "https://hscc-iccps27.hotcrp.com/",
@@ -2529,14 +2778,16 @@
             },
             "cfpUrl": "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/",
             "sources": [
-              "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/"
+              "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/",
+              "https://hscc-iccps27.hotcrp.com/deadlines"
             ],
-            "note": "各 track 接收 Regular、Short、Tool papers；poster/demo 另行征稿。",
-            "primary": true
+            "note": "官方重新开放摘要注册，改为 11 月 5 日与全文同时截止。11 月 6 日仅允许更新已提交稿件。",
+            "primary": true,
+            "submissionInfoUrl": "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/"
           },
           {
             "name": "Systems and Applications",
-            "abstractDeadline": "2026-10-29T23:59:59-12:00",
+            "abstractDeadline": "2026-11-05T23:59:59-12:00",
             "fullDeadline": "2026-11-05T23:59:59-12:00",
             "timezone": "AoE (UTC−12)",
             "submissionUrl": "https://hscc-iccps27.hotcrp.com/",
@@ -2548,14 +2799,16 @@
             },
             "cfpUrl": "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/",
             "sources": [
-              "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/"
+              "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/",
+              "https://hscc-iccps27.hotcrp.com/deadlines"
             ],
-            "note": "各 track 接收 Regular、Short、Tool papers；poster/demo 另行征稿。",
-            "primary": false
+            "note": "官方重新开放摘要注册，改为 11 月 5 日与全文同时截止。11 月 6 日仅允许更新已提交稿件。",
+            "primary": false,
+            "submissionInfoUrl": "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/"
           },
           {
             "name": "AI-enabled Autonomy",
-            "abstractDeadline": "2026-10-29T23:59:59-12:00",
+            "abstractDeadline": "2026-11-05T23:59:59-12:00",
             "fullDeadline": "2026-11-05T23:59:59-12:00",
             "timezone": "AoE (UTC−12)",
             "submissionUrl": "https://hscc-iccps27.hotcrp.com/",
@@ -2567,10 +2820,12 @@
             },
             "cfpUrl": "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/",
             "sources": [
-              "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/"
+              "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/",
+              "https://hscc-iccps27.hotcrp.com/deadlines"
             ],
-            "note": "各 track 接收 Regular、Short、Tool papers；poster/demo 另行征稿。",
-            "primary": false
+            "note": "官方重新开放摘要注册，改为 11 月 5 日与全文同时截止。11 月 6 日仅允许更新已提交稿件。",
+            "primary": false,
+            "submissionInfoUrl": "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/"
           }
         ],
         "acceptance": [
@@ -2637,7 +2892,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "官方说明 HSCC 与 ICCPS 于 2027 完全合并为 International Conference on Cyber-Physical and Autonomous Systems，保留两个前身简称。"
         ],
@@ -2649,11 +2904,15 @@
           {
             "url": "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://hscc-iccps27.hotcrp.com/deadlines",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -2663,6 +2922,10 @@
           {
             "url": "https://hscc-iccps2027.taylortjohnson.com/call-for-papers/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://hscc-iccps27.hotcrp.com/deadlines",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -2693,85 +2956,89 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/hscc.json",
-        "note": "已逐字段核验列出的官网/CFP；历史统计、作者参会政策、获奖论文与其余轨道仍待核验。"
+        "note": "双重核对新注册截止和全文截止，区分补交更新期。",
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
       "id": "sat",
       "detail": {
         "acronym": "SAT",
-        "year": 2026,
-        "officialUrl": "https://satisfiability.org/SAT26/",
+        "year": 2027,
+        "officialUrl": "https://satisfiability.org/SAT27/",
         "event": {
-          "start": "2026-07-20",
-          "end": "2026-07-23",
-          "location": "ISCTE, Lisbon, Portugal",
-          "source": "https://satisfiability.org/SAT26/",
+          "start": "2027-07-05",
+          "end": "2027-07-09",
+          "location": "Barcelona, Spain",
+          "source": "https://satisfiability.org/SAT27/",
           "additionalLocations": []
         },
         "tracks": [
           {
             "name": "Long papers",
+            "primary": true,
             "abstractDeadline": null,
             "fullDeadline": null,
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": "https://submissions.floc26.org/sat/",
+            "submissionUrl": null,
             "template": {
               "url": "https://www.dagstuhl.de/en/publishing/series/details/LIPIcs#author",
-              "year": 2026,
-              "status": "current",
-              "note": "该届官方投稿说明直接链接的模板。"
+              "year": null,
+              "status": "rolling",
+              "note": "SAT 2027 指定 LIPIcs LaTeX 格式，链接为出版方通用模板。"
             },
-            "cfpUrl": "https://satisfiability.org/SAT26/pages/cfp.html",
+            "cfpUrl": "https://satisfiability.org/SAT27/pages/cfp.html",
             "sources": [
-              "https://satisfiability.org/SAT26/pages/cfp.html"
+              "https://satisfiability.org/SAT27/pages/cfp.html"
             ],
-            "note": "",
-            "fullDeadlineDate": "2026-03-10",
-            "abstractDeadlineDate": "2026-03-02",
-            "primary": true
+            "note": "9–15 页，不含参考文献和附录。",
+            "fullDeadlineDate": "2027-02-22",
+            "abstractDeadlineDate": "2027-02-15",
+            "submissionInfoUrl": "https://satisfiability.org/SAT27/pages/cfp.html"
           },
           {
             "name": "Short papers",
+            "primary": false,
             "abstractDeadline": null,
             "fullDeadline": null,
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": "https://submissions.floc26.org/sat/",
+            "submissionUrl": null,
             "template": {
               "url": "https://www.dagstuhl.de/en/publishing/series/details/LIPIcs#author",
-              "year": 2026,
-              "status": "current",
-              "note": "该届官方投稿说明直接链接的模板。"
+              "year": null,
+              "status": "rolling",
+              "note": "SAT 2027 指定 LIPIcs LaTeX 格式，链接为出版方通用模板。"
             },
-            "cfpUrl": "https://satisfiability.org/SAT26/pages/cfp.html",
+            "cfpUrl": "https://satisfiability.org/SAT27/pages/cfp.html",
             "sources": [
-              "https://satisfiability.org/SAT26/pages/cfp.html"
+              "https://satisfiability.org/SAT27/pages/cfp.html"
             ],
-            "note": "",
-            "fullDeadlineDate": "2026-03-10",
-            "abstractDeadlineDate": "2026-03-02",
-            "primary": false
+            "note": "最多 8 页，不含参考文献和附录。",
+            "fullDeadlineDate": "2027-02-22",
+            "abstractDeadlineDate": "2027-02-15",
+            "submissionInfoUrl": "https://satisfiability.org/SAT27/pages/cfp.html"
           },
           {
             "name": "Tool papers",
+            "primary": false,
             "abstractDeadline": null,
             "fullDeadline": null,
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": "https://submissions.floc26.org/sat/",
+            "submissionUrl": null,
             "template": {
               "url": "https://www.dagstuhl.de/en/publishing/series/details/LIPIcs#author",
-              "year": 2026,
-              "status": "current",
-              "note": "该届官方投稿说明直接链接的模板。"
+              "year": null,
+              "status": "rolling",
+              "note": "SAT 2027 指定 LIPIcs LaTeX 格式，链接为出版方通用模板。"
             },
-            "cfpUrl": "https://satisfiability.org/SAT26/pages/cfp.html",
+            "cfpUrl": "https://satisfiability.org/SAT27/pages/cfp.html",
             "sources": [
-              "https://satisfiability.org/SAT26/pages/cfp.html"
+              "https://satisfiability.org/SAT27/pages/cfp.html"
             ],
-            "note": "",
-            "fullDeadlineDate": "2026-03-10",
-            "abstractDeadlineDate": "2026-03-02",
-            "primary": false
+            "note": "最多 8 页，不含参考文献和附录。",
+            "fullDeadlineDate": "2027-02-22",
+            "abstractDeadlineDate": "2027-02-15",
+            "submissionInfoUrl": "https://satisfiability.org/SAT27/pages/cfp.html"
           }
         ],
         "acceptance": [
@@ -2850,21 +3117,93 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
-        "notes": [],
+        "verifiedDate": "2026-12-19",
+        "notes": [
+          "官方征稿按 AoE 标注日期，未明确时刻。投稿系统链接尚未核实。"
+        ],
         "sources": [
-          {
-            "url": "https://satisfiability.org/SAT26/",
-            "label": "官方届次网页 / 投稿说明"
+          "https://satisfiability.org/SAT27/",
+          "https://satisfiability.org/SAT27/pages/cfp.html"
+        ],
+        "previousEdition": {
+          "year": 2026,
+          "officialUrl": "https://satisfiability.org/SAT26/",
+          "event": {
+            "start": "2026-07-20",
+            "end": "2026-07-23",
+            "location": "ISCTE, Lisbon, Portugal",
+            "source": "https://satisfiability.org/SAT26/",
+            "additionalLocations": []
           },
-          {
-            "url": "https://satisfiability.org/SAT26/pages/cfp.html",
-            "label": "官方届次网页 / 投稿说明"
-          }
-        ]
+          "tracks": [
+            {
+              "name": "Long papers",
+              "abstractDeadline": null,
+              "fullDeadline": null,
+              "timezone": "AoE (UTC−12)",
+              "submissionUrl": "https://submissions.floc26.org/sat/",
+              "template": {
+                "url": "https://www.dagstuhl.de/en/publishing/series/details/LIPIcs#author",
+                "year": 2026,
+                "status": "current",
+                "note": "该届官方投稿说明直接链接的模板。"
+              },
+              "cfpUrl": "https://satisfiability.org/SAT26/pages/cfp.html",
+              "sources": [
+                "https://satisfiability.org/SAT26/pages/cfp.html"
+              ],
+              "note": "",
+              "fullDeadlineDate": "2026-03-10",
+              "abstractDeadlineDate": "2026-03-02",
+              "primary": true
+            },
+            {
+              "name": "Short papers",
+              "abstractDeadline": null,
+              "fullDeadline": null,
+              "timezone": "AoE (UTC−12)",
+              "submissionUrl": "https://submissions.floc26.org/sat/",
+              "template": {
+                "url": "https://www.dagstuhl.de/en/publishing/series/details/LIPIcs#author",
+                "year": 2026,
+                "status": "current",
+                "note": "该届官方投稿说明直接链接的模板。"
+              },
+              "cfpUrl": "https://satisfiability.org/SAT26/pages/cfp.html",
+              "sources": [
+                "https://satisfiability.org/SAT26/pages/cfp.html"
+              ],
+              "note": "",
+              "fullDeadlineDate": "2026-03-10",
+              "abstractDeadlineDate": "2026-03-02",
+              "primary": false
+            },
+            {
+              "name": "Tool papers",
+              "abstractDeadline": null,
+              "fullDeadline": null,
+              "timezone": "AoE (UTC−12)",
+              "submissionUrl": "https://submissions.floc26.org/sat/",
+              "template": {
+                "url": "https://www.dagstuhl.de/en/publishing/series/details/LIPIcs#author",
+                "year": 2026,
+                "status": "current",
+                "note": "该届官方投稿说明直接链接的模板。"
+              },
+              "cfpUrl": "https://satisfiability.org/SAT26/pages/cfp.html",
+              "sources": [
+                "https://satisfiability.org/SAT26/pages/cfp.html"
+              ],
+              "note": "",
+              "fullDeadlineDate": "2026-03-10",
+              "abstractDeadlineDate": "2026-03-02",
+              "primary": false
+            }
+          ]
+        }
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -2874,12 +3213,21 @@
           {
             "url": "https://satisfiability.org/SAT26/pages/cfp.html",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://satisfiability.org/SAT27/",
+            "label": "本轮核对的官方会务或投稿页面"
+          },
+          {
+            "url": "https://satisfiability.org/SAT27/pages/cfp.html",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
           "allTracksCoverage",
           "attendance2023-2025",
-          "curatedPapers2025"
+          "curatedPapers2025",
+          "三类投稿的系统入口和具体时刻待核"
         ],
         "fieldChecks": {
           "edition": "verified",
@@ -2903,7 +3251,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/sat.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "已核对 SAT 2027 巴塞罗那会期、三类稿件、LIPIcs 格式、摘要和正文日期。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -2961,7 +3309,8 @@
             ],
             "note": "Checked this statistics/preface source. No final award-winning titles with verified paper links established here; candidates and ordinary accepted papers are not imported as award/Oral/Spotlight selections. Separate award page checks remain."
           }
-        }
+        },
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -2995,7 +3344,8 @@
               "https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers"
             ],
             "note": "",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers"
           }
         ],
         "acceptance": [
@@ -3074,7 +3424,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
@@ -3084,11 +3434,15 @@
           {
             "url": "https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences?conf=cocoon2026",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -3098,6 +3452,10 @@
           {
             "url": "https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences?conf=cocoon2026",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -3127,7 +3485,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/cocoon.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "复查该届官方征稿页面与投稿入口对应的会议信息。仅保留已确认的历史届次与截止信息。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -3185,7 +3543,8 @@
             ],
             "note": "Checked this statistics/preface source. No final award-winning titles with verified paper links established here; candidates and ordinary accepted papers are not imported as award/Oral/Spotlight selections. Separate award page checks remain."
           }
-        }
+        },
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -3219,7 +3578,8 @@
               "https://fmcad.forsyte.at/FMCAD26/cfp"
             ],
             "note": "延期按官网 4 月 24 日公告；时区和钟点来自 Important Dates。",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://fmcad.forsyte.at/FMCAD26/cfp"
           },
           {
             "name": "Tool & Case Study papers",
@@ -3238,7 +3598,8 @@
               "https://fmcad.forsyte.at/FMCAD26/cfp"
             ],
             "note": "延期按官网 4 月 24 日公告；时区和钟点来自 Important Dates。",
-            "primary": false
+            "primary": false,
+            "submissionInfoUrl": "https://fmcad.forsyte.at/FMCAD26/cfp"
           }
         ],
         "acceptance": [
@@ -3317,7 +3678,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "主会为 9 月 16–18 日；9 月 15 日为与 VSTTE 联合教程日。"
         ],
@@ -3333,11 +3694,15 @@
           {
             "url": "https://fmcad.forsyte.at/FMCAD26/cfp",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences/?conf=fmcad2026",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -3351,6 +3716,10 @@
           {
             "url": "https://fmcad.forsyte.at/FMCAD26/cfp",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences/?conf=fmcad2026",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -3385,7 +3754,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/fmcad.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "复查 2026 官方会务页与 EasyChair 届次，未复核精确时刻。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -3443,7 +3812,8 @@
             ],
             "note": "Checked this statistics/preface source. No final award-winning titles with verified paper links established here; candidates and ordinary accepted papers are not imported as award/Oral/Spotlight selections. Separate award page checks remain."
           }
-        }
+        },
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -3462,8 +3832,8 @@
         "tracks": [
           {
             "name": "Research papers",
-            "abstractDeadline": null,
-            "fullDeadline": null,
+            "abstractDeadline": "2026-07-08T23:59:59-12:00",
+            "fullDeadline": "2026-07-21T23:59:59-12:00",
             "timezone": "AoE (UTC−12)",
             "submissionUrl": "https://form.sdu.dk/CSL2027/",
             "template": {
@@ -3474,12 +3844,15 @@
             },
             "cfpUrl": "https://csl2027.github.io/index.html",
             "sources": [
-              "https://csl2027.github.io/index.html"
+              "https://csl2027.github.io/index.html",
+              "https://form.sdu.dk/CSL2027/deadlines",
+              "https://form.sdu.dk/CSL2027/"
             ],
-            "note": "",
-            "fullDeadlineDate": "2026-07-15",
+            "note": "HotCRP 历史最终期限折算为 7 月 21 日 AoE，官网当前未展示可读的全文时刻。",
+            "fullDeadlineDate": "2026-07-21",
             "abstractDeadlineDate": "2026-07-08",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://csl2027.github.io/index.html"
           }
         ],
         "acceptance": [
@@ -3546,7 +3919,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "官网现有主会日期为 1 月 26–29 日，workshops 为 1 月 25–26 日；搜索索引旧摘要可能仍显示 25–29 日。"
         ],
@@ -3554,16 +3927,24 @@
           {
             "url": "https://csl2027.github.io/index.html",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://form.sdu.dk/CSL2027/deadlines",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://csl2027.github.io/index.html",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://form.sdu.dk/CSL2027/deadlines",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -3589,7 +3970,8 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/csl.json",
-        "note": "已逐字段核验列出的官网/CFP；历史统计、作者参会政策、获奖论文与其余轨道仍待核验。"
+        "note": "按投稿系统 HST 时刻换算核对注册与最终交稿时间。",
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -3625,7 +4007,8 @@
             "note": "",
             "fullDeadlineDate": "2026-07-11",
             "abstractDeadlineDate": "2026-07-04",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://www.fsttcs.org.in/2026/"
           },
           {
             "name": "Track B",
@@ -3646,7 +4029,8 @@
             "note": "",
             "fullDeadlineDate": "2026-07-11",
             "abstractDeadlineDate": "2026-07-04",
-            "primary": false
+            "primary": false,
+            "submissionInfoUrl": "https://www.fsttcs.org.in/2026/"
           }
         ],
         "acceptance": [
@@ -3713,22 +4097,30 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://www.fsttcs.org.in/2026/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/my/conference?conf=fsttcs2026",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://www.fsttcs.org.in/2026/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/my/conference?conf=fsttcs2026",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -3754,7 +4146,8 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/fsttcs.json",
-        "note": "已逐字段核验列出的官网/CFP；历史统计、作者参会政策、获奖论文与其余轨道仍待核验。"
+        "note": "复查该届官方征稿页面与投稿入口对应的会议信息。仅保留已确认的历史届次与截止信息。",
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -3762,7 +4155,7 @@
       "detail": {
         "acronym": "DSAA",
         "year": 2026,
-        "officialUrl": "https://www.iiit.ac.in/dsaa-2026-call-for-participation/",
+        "officialUrl": "https://dsaa-2026.vercel.app/",
         "event": {
           "start": "2026-10-06",
           "end": "2026-10-09",
@@ -3770,7 +4163,52 @@
           "source": "https://www.iiit.ac.in/dsaa-2026-call-for-participation/",
           "additionalLocations": []
         },
-        "tracks": [],
+        "tracks": [
+          {
+            "name": "Research Track",
+            "primary": true,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": null,
+            "submissionUrl": "https://openreview.net/group?id=IEEE.org/DSAA/2026/Conference",
+            "template": {
+              "url": "https://www.ieee.org/conferences/publishing/templates",
+              "year": 2026,
+              "status": "current",
+              "note": "该届官方投稿说明指定的格式或模板。"
+            },
+            "cfpUrl": "https://dsaa-2026.vercel.app/calls/research-track",
+            "sources": [
+              "https://dsaa-2026.vercel.app/calls/research-track",
+              "https://dsaa-2026.vercel.app/key-dates"
+            ],
+            "note": "官网延期至 6 月 7 日，未核实确切时刻。",
+            "fullDeadlineDate": "2026-06-07",
+            "submissionInfoUrl": "https://dsaa-2026.vercel.app/calls/research-track"
+          },
+          {
+            "name": "Application, Data and Benchmark Track",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": null,
+            "submissionUrl": "https://openreview.net/group?id=IEEE.org/DSAA/2026/Conference",
+            "template": {
+              "url": "https://www.ieee.org/conferences/publishing/templates",
+              "year": 2026,
+              "status": "current",
+              "note": "该届官方投稿说明指定的格式或模板。"
+            },
+            "cfpUrl": "https://dsaa-2026.vercel.app/calls/application-track",
+            "sources": [
+              "https://dsaa-2026.vercel.app/calls/application-track",
+              "https://dsaa-2026.vercel.app/key-dates"
+            ],
+            "note": "官网延期至 6 月 7 日，未核实确切时刻。",
+            "fullDeadlineDate": "2026-06-07",
+            "submissionInfoUrl": "https://dsaa-2026.vercel.app/calls/application-track"
+          }
+        ],
         "acceptance": [
           {
             "year": 2023,
@@ -3835,38 +4273,69 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
-          "会议官网正文依赖动态加载；已由组织方 IIIT Hyderabad 官方通知核实会期地点，投稿细节仍待核验。"
+          "按会议官网更新后的征稿日期展示两个主轨。"
         ],
         "sources": [
           {
             "url": "https://www.iiit.ac.in/dsaa-2026-call-for-participation/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://dsaa-2026.vercel.app/",
+            "label": "官方会务或投稿页面"
+          },
+          {
+            "url": "https://dsaa-2026.vercel.app/calls/research-track",
+            "label": "官方会务或投稿页面"
+          },
+          {
+            "url": "https://dsaa-2026.vercel.app/key-dates",
+            "label": "官方会务或投稿页面"
+          },
+          {
+            "url": "https://dsaa-2026.vercel.app/calls/application-track",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://www.iiit.ac.in/dsaa-2026-call-for-participation/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://dsaa-2026.vercel.app/",
+            "label": "本轮核对的官方会务或投稿页面"
+          },
+          {
+            "url": "https://dsaa-2026.vercel.app/calls/research-track",
+            "label": "本轮核对的官方会务或投稿页面"
+          },
+          {
+            "url": "https://dsaa-2026.vercel.app/key-dates",
+            "label": "本轮核对的官方会务或投稿页面"
+          },
+          {
+            "url": "https://dsaa-2026.vercel.app/calls/application-track",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
           "allTracksCoverage",
           "acceptance2023-2025",
           "attendance2023-2025",
-          "curatedPapers2025",
-          "templates"
+          "curatedPapers2025"
         ],
         "fieldChecks": {
           "edition": "verified",
           "event": "verified",
-          "tracks": "not-checked",
-          "templates": "not-checked",
+          "tracks": "partial",
+          "templates": "partial",
           "acceptance2023-2025": "not-checked",
           "attendance2023-2025": "not-checked",
           "curatedPapers2025": "not-checked"
@@ -3884,7 +4353,8 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/dsaa.json",
-        "note": "已逐字段核验列出的官网/CFP；历史统计、作者参会政策、获奖论文与其余轨道仍待核验。"
+        "note": "复核 IEEE DSAA 2026 主会两轨延期、模板链接和 OpenReview 会场。",
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -3920,7 +4390,8 @@
             "note": "",
             "fullDeadlineDate": "2026-06-22",
             "abstractDeadlineDate": "2026-06-22",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://ictac2026.github.io/cfp/"
           },
           {
             "name": "Short papers",
@@ -3941,7 +4412,8 @@
             "note": "",
             "fullDeadlineDate": "2026-06-22",
             "abstractDeadlineDate": "2026-06-22",
-            "primary": false
+            "primary": false,
+            "submissionInfoUrl": "https://ictac2026.github.io/cfp/"
           },
           {
             "name": "Tool papers",
@@ -3962,7 +4434,8 @@
             "note": "",
             "fullDeadlineDate": "2026-06-22",
             "abstractDeadlineDate": "2026-06-22",
-            "primary": false
+            "primary": false,
+            "submissionInfoUrl": "https://ictac2026.github.io/cfp/"
           }
         ],
         "acceptance": [
@@ -4029,7 +4502,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
@@ -4039,11 +4512,15 @@
           {
             "url": "https://ictac2026.github.io/cfp/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences/?conf=ictac2026",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -4053,6 +4530,10 @@
           {
             "url": "https://ictac2026.github.io/cfp/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences/?conf=ictac2026",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -4083,7 +4564,8 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/ictac.json",
-        "note": "已逐字段核验列出的官网/CFP；历史统计、作者参会政策、获奖论文与其余轨道仍待核验。"
+        "note": "核对 CFP 延期后摘要和全文均为 6 月 22 日 AoE。",
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -4091,29 +4573,37 @@
       "detail": {
         "acronym": "IPCO",
         "year": 2027,
-        "officialUrl": "https://ieor.columbia.edu/ipco2027/call-papers",
+        "officialUrl": "https://ieor.columbia.edu/ipco2027",
         "event": {
           "start": "2027-06-15",
           "end": "2027-06-17",
           "location": "Columbia University, New York City, USA",
-          "source": "https://ieor.columbia.edu/ipco2027/call-papers",
+          "source": "https://ieor.columbia.edu/ipco2027",
           "additionalLocations": []
         },
         "tracks": [
           {
             "name": "Extended abstracts",
             "abstractDeadline": null,
-            "fullDeadline": null,
+            "fullDeadline": "2026-11-10T23:59:59-12:00",
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": null,
-            "template": null,
-            "cfpUrl": "https://ieor.columbia.edu/ipco2027/call-papers",
+            "submissionUrl": "https://ipco2027.hotcrp.com/",
+            "template": {
+              "url": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines",
+              "year": null,
+              "status": "rolling",
+              "note": "主办方指定 Springer LNCS 格式，链接为出版方通用说明。"
+            },
+            "cfpUrl": "https://ieor.columbia.edu/ipco2027/ipco-2027-call-papers",
             "sources": [
-              "https://ieor.columbia.edu/ipco2027/call-papers"
+              "https://ieor.columbia.edu/ipco2027/ipco-2027-call-papers",
+              "https://ipco2027.hotcrp.com/",
+              "https://ipco2027.hotcrp.com/deadlines"
             ],
-            "note": "官网要求 LNCS；投稿系统尚待公布。",
+            "note": "扩展摘要最多 12 页，具体排版与匿名要求见征稿页。",
             "fullDeadlineDate": "2026-11-10",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://ieor.columbia.edu/ipco2027/ipco-2027-call-papers"
           }
         ],
         "acceptance": [
@@ -4180,36 +4670,67 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://ieor.columbia.edu/ipco2027/call-papers",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://ieor.columbia.edu/ipco2027",
+            "label": "官方会务或投稿页面"
+          },
+          {
+            "url": "https://ieor.columbia.edu/ipco2027/ipco-2027-call-papers",
+            "label": "官方会务或投稿页面"
+          },
+          {
+            "url": "https://ipco2027.hotcrp.com/",
+            "label": "官方会务或投稿页面"
+          },
+          {
+            "url": "https://ipco2027.hotcrp.com/deadlines",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://ieor.columbia.edu/ipco2027/call-papers",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://ieor.columbia.edu/ipco2027",
+            "label": "本轮核对的官方会务或投稿页面"
+          },
+          {
+            "url": "https://ieor.columbia.edu/ipco2027/ipco-2027-call-papers",
+            "label": "本轮核对的官方会务或投稿页面"
+          },
+          {
+            "url": "https://ipco2027.hotcrp.com/",
+            "label": "本轮核对的官方会务或投稿页面"
+          },
+          {
+            "url": "https://ipco2027.hotcrp.com/deadlines",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
           "allTracksCoverage",
           "acceptance2023-2025",
           "attendance2023-2025",
-          "curatedPapers2025",
-          "templates"
+          "curatedPapers2025"
         ],
         "fieldChecks": {
           "edition": "verified",
           "event": "verified",
           "tracks": "partial",
-          "templates": "not-checked",
+          "templates": "partial",
           "acceptance2023-2025": "not-checked",
           "attendance2023-2025": "not-checked",
           "curatedPapers2025": "not-checked"
@@ -4232,7 +4753,8 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/ipco.json",
-        "note": "已逐字段核验列出的官网/CFP；历史统计、作者参会政策、获奖论文与其余轨道仍待核验。"
+        "note": "核对哥伦比亚大学本届主页、新版征稿页及 HotCRP 最终时刻。",
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -4248,7 +4770,35 @@
           "source": "https://fscd-cade.science.ru.nl/",
           "additionalLocations": []
         },
-        "tracks": [],
+        "tracks": [
+          {
+            "name": "FSCD Papers",
+            "timezone": null,
+            "submissionUrl": "https://easychair.org/conferences/?conf=fscd2027",
+            "template": {
+              "url": "https://submission.dagstuhl.de/series/details/5",
+              "year": 2027,
+              "status": "current",
+              "note": "采用 Dagstuhl LIPIcs 模板。按 FSCD 分轨页核对 EasyChair。"
+            },
+            "cfpUrl": "https://fscd-cade.science.ru.nl/calls/papers-fscd",
+            "sources": [
+              "https://fscd-cade.science.ru.nl/",
+              "https://fscd-cade.science.ru.nl/calls/papers-fscd",
+              {
+                "url": "https://submission.dagstuhl.de/series/details/5",
+                "label": "本届论文格式"
+              }
+            ],
+            "note": "时间来自联办官网中明确标为 FSCD 的两项，2 月两项属于 CADE。",
+            "primary": true,
+            "abstractDeadline": null,
+            "abstractDeadlineDate": "2027-04-19",
+            "fullDeadline": null,
+            "fullDeadlineDate": "2027-04-26",
+            "submissionInfoUrl": "https://fscd-cade.science.ru.nl/calls/papers-fscd"
+          }
+        ],
         "acceptance": [
           {
             "year": 2023,
@@ -4342,9 +4892,9 @@
           ],
           "selectionNote": "Official 2025 proceedings identify these awards; each paper link was checked against the publisher page. No ordinary accepted papers are relabeled as Oral or Spotlight. Remaining categories and supplemental selections are not fully audited."
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
-          "联合主页目前列出的 2 月摘要/全文日期属于 CADE，未用作 FSCD 截止日。"
+          "FSCD 与 CADE 联办。FSCD 主会 8 月 23–26 日，8 月 21–22 日为工作坊。"
         ],
         "sources": [
           {
@@ -4354,12 +4904,16 @@
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://fscd-cade.science.ru.nl/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://fscd-cade.science.ru.nl/calls/papers-fscd",
+            "label": "征稿与官方格式依据"
           }
         ],
         "missingFields": [
@@ -4367,13 +4921,13 @@
           "acceptance2023-2025",
           "attendance2023-2025",
           "curatedPapers2025",
-          "templates"
+          "时区、时刻待核"
         ],
         "fieldChecks": {
           "edition": "verified",
           "event": "verified",
-          "tracks": "not-checked",
-          "templates": "not-checked",
+          "tracks": "partial",
+          "templates": "partial",
           "acceptance2023-2025": "partial",
           "attendance2023-2025": "partial",
           "curatedPapers2025": "partial"
@@ -4391,7 +4945,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/fscd.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "核对 FSCD 专属摘要和全文日期，未见明确时刻。 采用 Dagstuhl LIPIcs 模板。按 FSCD 分轨页核对 EasyChair。",
         "historyChecks": {
           "acceptance2024": {
             "checkedAt": "2026-10-28",
@@ -4468,7 +5022,8 @@
             ],
             "note": "",
             "fullDeadlineDate": "2026-06-29",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://www.algo-door.com/isaac2026/call-for-papers.html"
           }
         ],
         "acceptance": [
@@ -4582,7 +5137,7 @@
           ],
           "selectionNote": "Official 2025 proceedings identify these awards; each paper link was checked against the publisher page. No ordinary accepted papers are relabeled as Oral or Spotlight. Remaining categories and supplemental selections are not fully audited."
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "主会 12 月 7–9 日；12 月 6 日为欢迎活动。"
         ],
@@ -4594,11 +5149,15 @@
           {
             "url": "https://www.algo-door.com/isaac2026/call-for-papers.html",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences/?conf=isaac2026",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -4608,6 +5167,10 @@
           {
             "url": "https://www.algo-door.com/isaac2026/call-for-papers.html",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences/?conf=isaac2026",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -4637,7 +5200,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/isaac.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "复查该届官方征稿页面与投稿入口对应的会议信息。仅保留已确认的历史届次与截止信息。",
         "historyChecks": {
           "acceptance2023": {
             "checkedAt": "2026-10-28",
@@ -4695,7 +5258,8 @@
             ],
             "note": "Checked this statistics/preface source; no main-conference requirement or remote exception for authors could be established. In-person event format or attendance counts do not prove mandatory physical presentation. A dedicated author-policy check is still required."
           }
-        }
+        },
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -4715,17 +5279,21 @@
           {
             "name": "Research papers",
             "abstractDeadline": null,
-            "fullDeadline": null,
+            "fullDeadline": "2026-04-24T23:59:59-12:00",
             "timezone": "AoE (UTC−12)",
             "submissionUrl": "https://mfcs26.hotcrp.com/",
             "template": null,
             "cfpUrl": "https://mfcs2026.irif.fr/",
             "sources": [
-              "https://mfcs2026.irif.fr/"
+              "https://mfcs2026.irif.fr/",
+              {
+                "url": "https://mfcs26.hotcrp.com/deadlines",
+                "label": "HotCRP · 报名及提交硬截止"
+              }
             ],
-            "note": "官网要求 LIPIcs 格式；模板直接下载链接尚未核验。",
-            "fullDeadlineDate": "2026-04-24",
-            "primary": true
+            "note": "官网要求 LIPIcs 格式；模板直接下载链接尚未核验。 系统原时间为提交 Apr 24, 2026, 11:59:59 PM AoE，按 AoE 展示。",
+            "primary": true,
+            "deadlineSourceLabel": "HotCRP 公开截止配置"
           }
         ],
         "acceptance": [
@@ -4792,22 +5360,30 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://mfcs2026.irif.fr/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://mfcs26.hotcrp.com/deadlines",
+            "label": "本届会期与投稿依据"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://mfcs2026.irif.fr/",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://mfcs26.hotcrp.com/deadlines",
+            "label": "本轮核对 · MFCS 2026"
           }
         ],
         "missingFields": [
@@ -4821,7 +5397,7 @@
           "edition": "verified",
           "event": "verified",
           "tracks": "partial",
-          "templates": "not-checked",
+          "templates": "partial",
           "acceptance2023-2025": "not-checked",
           "attendance2023-2025": "not-checked",
           "curatedPapers2025": "not-checked"
@@ -4834,7 +5410,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/mfcs.json",
-        "note": "已逐字段核验列出的官网/CFP；历史统计、作者参会政策、获奖论文与其余轨道仍待核验。"
+        "note": "核对本次列出的 HotCRP 注册或投稿时刻。区分首次提交与修订，未列明的时刻不补推。"
       }
     },
     {
@@ -4868,7 +5444,8 @@
               "https://events.gwdg.de/event/1460/page/476-submissions"
             ],
             "note": "总览写 October 11, 23:59 AoE，但该日期行未写年份；完整年份待投稿系统交叉核验，不生成精确倒计时。",
-            "primary": true
+            "primary": true,
+            "submissionInfoUrl": "https://events.gwdg.de/event/1460/page/476-submissions"
           },
           {
             "name": "Track B — Automata, Logic, Semantics, Theory of Programming",
@@ -4887,7 +5464,8 @@
               "https://events.gwdg.de/event/1460/page/476-submissions"
             ],
             "note": "总览写 October 11, 23:59 AoE，但该日期行未写年份；完整年份待投稿系统交叉核验，不生成精确倒计时。",
-            "primary": false
+            "primary": false,
+            "submissionInfoUrl": "https://events.gwdg.de/event/1460/page/476-submissions"
           }
         ],
         "acceptance": [
@@ -4954,7 +5532,7 @@
           "sources": [],
           "selectionNote": "尚未核验官方获奖/oral/spotlight名单，不以普通录用论文填充。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
@@ -4968,11 +5546,15 @@
           {
             "url": "https://events.gwdg.de/event/1460/page/476-submissions",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://events.gwdg.de/event/1460/",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -4986,6 +5568,10 @@
           {
             "url": "https://events.gwdg.de/event/1460/page/476-submissions",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://events.gwdg.de/event/1460/",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
@@ -5021,7 +5607,8 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/stacs.json",
-        "note": "已逐字段核验列出的官网/CFP；历史统计、作者参会政策、获奖论文与其余轨道仍待核验。"
+        "note": "本届页面核实两轨和会期。日期行仍未标年份，未推定精确时刻。",
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     },
     {
@@ -5044,13 +5631,19 @@
             "fullDeadline": "2026-05-24T23:59:00-12:00",
             "timezone": "AoE (UTC−12)",
             "submissionUrl": "https://easychair.org/conferences/?conf=setta2026",
-            "template": null,
+            "template": {
+              "url": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines",
+              "year": 2026,
+              "status": "current",
+              "note": "该届官方投稿说明指定的格式或模板。"
+            },
             "cfpUrl": "https://www.setta2026.sg/home/call-for-papers",
             "sources": [
               "https://www.setta2026.sg/home/call-for-papers"
             ],
-            "note": "按官网删除线修订后的延期日期；要求 LNCS 格式，独立模板链接尚待核验。",
-            "primary": true
+            "note": "按官网延期后的日期记录。使用 Springer LNCS 格式。",
+            "primary": true,
+            "submissionInfoUrl": "https://www.setta2026.sg/home/call-for-papers"
           },
           {
             "name": "Round 2",
@@ -5058,13 +5651,19 @@
             "fullDeadline": "2026-08-24T23:59:00-12:00",
             "timezone": "AoE (UTC−12)",
             "submissionUrl": "https://easychair.org/conferences/?conf=setta2026",
-            "template": null,
+            "template": {
+              "url": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines",
+              "year": 2026,
+              "status": "current",
+              "note": "该届官方投稿说明指定的格式或模板。"
+            },
             "cfpUrl": "https://www.setta2026.sg/home/call-for-papers",
             "sources": [
               "https://www.setta2026.sg/home/call-for-papers"
             ],
-            "note": "按官网删除线修订后的延期日期；要求 LNCS 格式，独立模板链接尚待核验。",
-            "primary": false
+            "note": "按官网延期后的日期记录。使用 Springer LNCS 格式。",
+            "primary": false,
+            "submissionInfoUrl": "https://www.setta2026.sg/home/call-for-papers"
           }
         ],
         "acceptance": [
@@ -5160,7 +5759,7 @@
           ],
           "selectionNote": "Best Paper verified in the 2025 proceedings preface; chapter link taken from publisher table of contents. No supplemental Oral/Spotlight selections verified."
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
@@ -5170,11 +5769,15 @@
           {
             "url": "https://www.setta2026.sg/home/call-for-papers",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences/?conf=setta2026",
+            "label": "官方会务或投稿页面"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -5184,20 +5787,23 @@
           {
             "url": "https://www.setta2026.sg/home/call-for-papers",
             "label": "官方届次网页 / 投稿说明"
+          },
+          {
+            "url": "https://easychair.org/conferences/?conf=setta2026",
+            "label": "本轮核对的官方会务或投稿页面"
           }
         ],
         "missingFields": [
           "allTracksCoverage",
           "acceptance2023-2025",
           "attendance2023-2025",
-          "curatedPapers2025",
-          "templates"
+          "curatedPapers2025"
         ],
         "fieldChecks": {
           "edition": "verified",
           "event": "verified",
           "tracks": "partial",
-          "templates": "not-checked",
+          "templates": "partial",
           "acceptance2023-2025": "partial",
           "attendance2023-2025": "partial",
           "curatedPapers2025": "partial"
@@ -5215,7 +5821,7 @@
           }
         ],
         "evidenceFile": "research/evidence/theory/setta.json",
-        "note": "已核验列示的官网/CFP与历史来源；各字段的实查范围见 fieldChecks/historyChecks。未确认值保持为空，全部轨道、历史参会政策及精选论文覆盖仍不完整。",
+        "note": "复查该届官方征稿页面与投稿入口对应的会议信息。仅保留已确认的历史届次与截止信息。 同步核对稿件格式要求。",
         "historyChecks": {
           "acceptance2024": {
             "checkedAt": "2026-10-28",
@@ -5257,7 +5863,8 @@
             ],
             "note": "Checked this statistics/preface source; no main-conference requirement or remote exception for authors could be established. In-person event format or attendance counts do not prove mandatory physical presentation. A dedicated author-policy check is still required."
           }
-        }
+        },
+        "checkedScope": "仅复核说明列出的会务和投稿字段。历史统计、参会要求和论文沿用原来源。"
       }
     }
   ]

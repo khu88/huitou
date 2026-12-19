@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-10-28",
+  "asOf": "2026-12-19",
   "conferences": [
     {
       "id": "cscw",
@@ -22,12 +22,17 @@
             "submissionUrl": null,
             "cfpUrl": "https://cscw.acm.org/rolling.html",
             "template": null,
-            "note": "CSCW 采用滚动投稿与期刊录用机制；不设一个固定的年度主论文截止。会议展示录用条件以官方 rolling 页面为准。",
+            "note": "全年滚动投稿。官网的 Submit Now 指向 PACM HCI/CSCW 期刊页 https://dl.acm.org/journal/pacmhci/tracks/cscw ，独立投稿系统待确认。议程确定后录用的稿件顺延至下一届展示。",
             "sources": [
               {
                 "url": "https://cscw.acm.org/rolling.html",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "2027 年起的 PACM HCI 机制",
+                "verifiedDate": "2026-12-19"
+              },
+              {
+                "url": "https://cscw.acm.org/2027/",
+                "label": "会议官网及日程",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "deadlineMode": "rolling"
@@ -93,34 +98,34 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://cscw.acm.org/2027/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://cscw.acm.org/rolling.html",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "2027 年起的 PACM HCI 机制",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://cscw.acm.org/2027/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://cscw.acm.org/rolling.html",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "2027 年起的 PACM HCI 机制",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
@@ -134,8 +139,8 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "会期地点、无固定年度截止与邀请展示规则。期刊端独立表单尚未核实。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
@@ -162,56 +167,135 @@
               "url": "https://chi2027.acm.org/chi-publication-formats/",
               "year": 2027,
               "status": "current",
-              "note": "2027官方格式页；审稿用单栏 ACM manuscript,review,anonymous。"
+              "note": "本届征稿页所列模板或格式要求。"
             },
             "sources": [
-              "https://chi2027.acm.org/authors/papers/"
+              {
+                "url": "https://chi2027.acm.org/authors/papers/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
             ],
             "note": "官方明确没有单独摘要截止；12月3日是已进入修订流程的重投稿截止，不能当作新稿DDL。",
             "primary": true,
-            "fullTimezone": "AoE (UTC−12)"
+            "fullTimezone": "AoE (UTC−12)",
+            "cfpUrl": "https://chi2027.acm.org/authors/papers/"
           },
           {
             "name": "Posters",
             "abstractDeadline": null,
             "fullDeadline": "2027-01-21T23:59:00-12:00",
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": null,
-            "template": null,
+            "submissionUrl": "https://new.precisionconference.com/",
+            "template": {
+              "url": "https://chi2027.acm.org/chi-publication-formats/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
             "sources": [
-              "https://chi2027.acm.org/"
+              "https://chi2027.acm.org/",
+              {
+                "url": "https://chi2027.acm.org/authors/posters/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
             ],
-            "note": "专用投稿入口与该Track模板尚未核验。",
+            "note": "在 PCS 选择 Posters，格式按海报征稿页。",
             "primary": false,
-            "fullTimezone": "AoE (UTC−12)"
+            "fullTimezone": "AoE (UTC−12)",
+            "cfpUrl": "https://chi2027.acm.org/authors/posters/"
           },
           {
             "name": "Interactive Demos",
             "abstractDeadline": null,
             "fullDeadline": "2027-01-21T23:59:00-12:00",
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": null,
-            "template": null,
+            "submissionUrl": "https://new.precisionconference.com/",
+            "template": {
+              "url": "https://chi2027.acm.org/chi-publication-formats/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
             "sources": [
-              "https://chi2027.acm.org/"
+              "https://chi2027.acm.org/",
+              {
+                "url": "https://chi2027.acm.org/authors/interactive-demos/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
             ],
-            "note": "专用投稿入口与该Track模板尚未核验。",
+            "note": "演示提案最多 6 页，不含参考文献。",
             "primary": false,
-            "fullTimezone": "AoE (UTC−12)"
+            "fullTimezone": "AoE (UTC−12)",
+            "cfpUrl": "https://chi2027.acm.org/authors/interactive-demos/"
           },
           {
             "name": "Panels",
             "abstractDeadline": null,
             "fullDeadline": "2026-11-19T23:59:00-12:00",
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": null,
-            "template": null,
+            "submissionUrl": "https://new.precisionconference.com/",
+            "template": {
+              "url": "https://chi2027.acm.org/chi-publication-formats/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
             "sources": [
-              "https://chi2027.acm.org/"
+              "https://chi2027.acm.org/",
+              {
+                "url": "https://chi2027.acm.org/authors/panels/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
             ],
-            "note": "专用投稿入口与该Track模板尚未核验。",
+            "note": "小组讨论提案，不是主会论文。",
             "primary": false,
-            "fullTimezone": "AoE (UTC−12)"
+            "fullTimezone": "AoE (UTC−12)",
+            "cfpUrl": "https://chi2027.acm.org/authors/panels/"
+          },
+          {
+            "name": "Student Research Competition",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-01-21T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/",
+            "cfpUrl": "https://chi2027.acm.org/authors/student-research-competition/",
+            "template": {
+              "url": "https://chi2027.acm.org/chi-publication-formats/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "学生研究竞赛，限满足资格要求的学生投稿。",
+            "sources": [
+              {
+                "url": "https://chi2027.acm.org/authors/student-research-competition/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Journals — Presentation Request",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-01-14T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/",
+            "cfpUrl": "https://chi2027.acm.org/authors/journals/",
+            "template": null,
+            "note": "期刊论文申请在 CHI 展示，非普通新稿。",
+            "sources": [
+              {
+                "url": "https://chi2027.acm.org/authors/journals/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
           }
         ],
         "acceptance": [
@@ -252,9 +336,9 @@
           "note": "官方公告确认50篇Best Paper；动态奖项页面未提取到逐篇标题，待补10篇。",
           "evidence": "https://chi2025.acm.org/best-paper-and-honorable-mention-awards-at-chi-2025/"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
-          "保留原项目已核验的详细 Track、统计、参会政策和精选论文；本轮新增核验范围以 audit 与各字段来源为准。"
+          "截止按各类别 Important Dates 标注的 AoE 当日结束，界面显示到分钟。"
         ],
         "attendance": [
           {
@@ -412,8 +496,8 @@
         "sources": [
           {
             "url": "https://chi2027.acm.org",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://chi2023.acm.org/2023/01/27/the-chi2023-approach-to-a-hybrid-conference-format/",
@@ -438,17 +522,47 @@
           {
             "label": "SIGCHI 官方公开 program 数据",
             "url": "https://files.sigchi.org/conference/program/CHI/2025"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/posters/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/interactive-demos/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/panels/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/student-research-competition/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/journals/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://chi2027.acm.org",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://chi2023.acm.org/2023/01/27/the-chi2023-approach-to-a-hybrid-conference-format/",
@@ -473,28 +587,57 @@
           {
             "label": "SIGCHI 官方公开 program 数据",
             "url": "https://files.sigchi.org/conference/program/CHI/2025"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/posters/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/interactive-demos/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/panels/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/student-research-competition/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://chi2027.acm.org/authors/journals/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
-          "submission-portals",
           "templates",
           "acceptance-2023",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "会期、六个类别的 PCS 入口与截止，新增学生研究竞赛及期刊论文展示。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
       "id": "ubicomp",
       "detail": {
         "year": 2027,
-        "officialUrl": "https://sigchi.org/events/ubicomp-2027/",
+        "officialUrl": "https://www.ubicomp.org/ubicomp-iswc-2027/",
         "event": {
           "start": "2027-10-03",
           "end": "2027-10-07",
-          "location": "Seoul Dragon City, Seoul, Republic of Korea",
-          "source": "https://sigchi.org/events/ubicomp-2027/"
+          "location": "Grand Walkerhill Seoul, Seoul, Republic of Korea",
+          "source": "https://www.ubicomp.org/ubicomp-iswc-2027/"
         },
         "tracks": [],
         "acceptance": [
@@ -557,24 +700,36 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
-        "notes": [],
+        "verifiedDate": "2026-12-19",
+        "notes": [
+          "大会官网列 Grand Walkerhill Seoul，SIGCHI 日历仍列 Seoul Dragon City。两者日期一致，场地优先采用本届官网。"
+        ],
         "sources": [
           {
             "url": "https://sigchi.org/events/ubicomp-2027/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.ubicomp.org/ubicomp-iswc-2027/",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://sigchi.org/events/ubicomp-2027/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.ubicomp.org/ubicomp-iswc-2027/",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
@@ -590,65 +745,49 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "核对大会官网与 SIGCHI 日历的会期和场地差异。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
       "id": "uist",
       "detail": {
-        "year": 2026,
-        "officialUrl": "https://uist.acm.org/2026/",
+        "year": 2027,
+        "officialUrl": "https://uist.acm.org/2027/",
         "event": {
-          "start": "2026-11-02",
-          "end": "2026-11-05",
-          "location": "Renaissance Center, Detroit, Michigan, USA",
-          "source": "https://uist.acm.org/2026/"
+          "start": "2027-10-27",
+          "end": "2027-10-29",
+          "location": "VIECON, Vienna, Austria",
+          "source": "https://uist.acm.org/2027/"
         },
         "tracks": [
           {
             "name": "Papers",
             "primary": true,
-            "fullDeadline": "2026-03-31T23:59:00-12:00",
-            "abstractDeadline": "2026-03-24T23:59:00-12:00",
-            "timezone": "AoE (UTC−12)",
-            "submissionUrl": "https://new.precisionconference.com/submissions",
-            "cfpUrl": "https://uist.acm.org/2026/cfp",
+            "abstractDeadline": "2027-03-31T17:00:00+02:00",
+            "fullDeadline": "2027-04-07T17:00:00+02:00",
+            "timezone": "CEST (UTC+02:00)",
+            "submissionUrl": null,
+            "cfpUrl": "https://uist.acm.org/2027/",
             "template": {
               "url": "https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip",
               "year": 2026,
-              "status": "current",
-              "note": "本届要求双栏sigconf，匿名review格式；见CFP。"
+              "status": "fallback",
+              "note": "2026 年 ACM 模板供参考，待 2027 投稿规范发布后复核。"
             },
-            "note": "",
+            "note": "摘要、正文分别在维也纳当地时间 3 月 31 日、4 月 7 日 17:00 截止；4 月 9 日 17:00 只收补充材料。投稿系统待确认。",
             "sources": [
               {
-                "url": "https://uist.acm.org/2026/cfp",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
-              }
-            ],
-            "fullTimezone": "AoE (UTC−12)",
-            "abstractTimezone": "AoE (UTC−12)"
-          },
-          {
-            "name": "Posters / Demos",
-            "primary": false,
-            "fullDeadline": "2026-07-10T23:59:00-12:00",
-            "abstractDeadline": null,
-            "timezone": "AoE (UTC−12)",
-            "submissionUrl": "https://new.precisionconference.com/submissions",
-            "cfpUrl": "https://uist.acm.org/2026/cfp",
-            "template": null,
-            "note": "",
-            "sources": [
+                "url": "https://uist.acm.org/2027/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              },
               {
                 "url": "https://uist.acm.org/2026/cfp",
-                "label": "会议官方页面",
+                "label": "2026 投稿格式参考",
                 "verifiedDate": "2026-10-28"
               }
-            ],
-            "fullTimezone": "AoE (UTC−12)"
+            ]
           }
         ],
         "acceptance": [
@@ -846,57 +985,30 @@
           ],
           "selectionNote": "收录官方全部 6 篇 Best Papers；主题覆盖创作工具、可持续计算、社交系统、形变界面、制造和混合现实。Honorable Mentions 未误标为 Best Paper。"
         },
-        "verifiedDate": "2026-10-28",
-        "notes": [],
+        "verifiedDate": "2026-12-19",
+        "notes": [
+          "官网列出的全会日期为 10 月 26–29 日，26 日为 Workshops 和 Doctoral Symposium，主会为 27–29 日。"
+        ],
         "sources": [
           {
-            "url": "https://uist.acm.org/2026/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://hci.cs.uni-saarland.de/wp-content/uploads/publications/follmer_uist23_frontmatter.pdf",
-            "label": "官方/出版方原始统计或前言",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://uist.acm.org/2026/cfp",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://uist.acm.org/2025/awards/",
-            "label": "2025 官方奖项 / 会议前言",
-            "verifiedDate": "2026-10-28"
+            "url": "https://uist.acm.org/2027/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
-            "url": "https://uist.acm.org/2026/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://hci.cs.uni-saarland.de/wp-content/uploads/publications/follmer_uist23_frontmatter.pdf",
-            "label": "官方/出版方原始统计或前言",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://uist.acm.org/2026/cfp",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://uist.acm.org/2025/awards/",
-            "label": "2025 官方奖项 / 会议前言",
-            "verifiedDate": "2026-10-28"
+            "url": "https://uist.acm.org/2027/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
+          "submission-portals",
           "templates",
           "attendance-2023",
           "acceptance-2024",
@@ -905,9 +1017,91 @@
           "attendance-2025",
           "2025-oral-spotlight-topic-supplement"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
-      }
+        "checkedScope": "会期与场地、主论文摘要和全文截止。按官网维也纳当地时间，两个日期均为 CEST。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
+      },
+      "previousEditions": [
+        {
+          "year": 2026,
+          "officialUrl": "https://uist.acm.org/2026/",
+          "event": {
+            "start": "2026-11-02",
+            "end": "2026-11-05",
+            "location": "Renaissance Center, Detroit, Michigan, USA",
+            "source": "https://uist.acm.org/2026/"
+          },
+          "sources": [
+            {
+              "url": "https://uist.acm.org/2026/",
+              "label": "会议官方页面",
+              "verifiedDate": "2026-10-28"
+            },
+            {
+              "url": "https://hci.cs.uni-saarland.de/wp-content/uploads/publications/follmer_uist23_frontmatter.pdf",
+              "label": "官方/出版方原始统计或前言",
+              "verifiedDate": "2026-10-28"
+            },
+            {
+              "url": "https://uist.acm.org/2026/cfp",
+              "label": "会议官方页面",
+              "verifiedDate": "2026-10-28"
+            },
+            {
+              "url": "https://uist.acm.org/2025/awards/",
+              "label": "2025 官方奖项 / 会议前言",
+              "verifiedDate": "2026-10-28"
+            }
+          ],
+          "tracks": [
+            {
+              "name": "Papers",
+              "primary": true,
+              "fullDeadline": "2026-03-31T23:59:00-12:00",
+              "abstractDeadline": "2026-03-24T23:59:00-12:00",
+              "timezone": "AoE (UTC−12)",
+              "submissionUrl": "https://new.precisionconference.com/submissions",
+              "cfpUrl": "https://uist.acm.org/2026/cfp",
+              "template": {
+                "url": "https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip",
+                "year": 2026,
+                "status": "current",
+                "note": "本届要求双栏sigconf，匿名review格式；见CFP。"
+              },
+              "note": "",
+              "sources": [
+                {
+                  "url": "https://uist.acm.org/2026/cfp",
+                  "label": "会议官方页面",
+                  "verifiedDate": "2026-10-28"
+                }
+              ],
+              "fullTimezone": "AoE (UTC−12)",
+              "abstractTimezone": "AoE (UTC−12)"
+            },
+            {
+              "name": "Posters / Demos",
+              "primary": false,
+              "fullDeadline": "2026-07-10T23:59:00-12:00",
+              "abstractDeadline": null,
+              "timezone": "AoE (UTC−12)",
+              "submissionUrl": "https://new.precisionconference.com/submissions",
+              "cfpUrl": "https://uist.acm.org/2026/cfp",
+              "template": null,
+              "note": "",
+              "sources": [
+                {
+                  "url": "https://uist.acm.org/2026/cfp",
+                  "label": "会议官方页面",
+                  "verifiedDate": "2026-10-28"
+                }
+              ],
+              "fullTimezone": "AoE (UTC−12)"
+            }
+          ],
+          "notes": [],
+          "verifiedDate": "2026-10-28"
+        }
+      ]
     },
     {
       "id": "group",
@@ -918,7 +1112,7 @@
           "start": "2027-01-10",
           "end": "2027-01-13",
           "location": "Sea Palms Resort, St. Simons Island, Georgia, USA",
-          "source": "https://group.acm.org/conferences/group27/"
+          "source": "https://sigchi.org/events/group-2027/"
         },
         "tracks": [],
         "acceptance": [
@@ -981,7 +1175,7 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "会议独立网站本次返回 403；日期地点使用 ACM SIGCHI 主办方日历，投稿细则仍待核实。"
         ],
@@ -993,13 +1187,13 @@
           },
           {
             "url": "https://sigchi.org/events/group-2027/",
-            "label": "ACM SIGCHI 官方会议日历",
-            "verifiedDate": "2026-10-28"
+            "label": "SIGCHI 会议日历",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -1009,8 +1203,8 @@
           },
           {
             "url": "https://sigchi.org/events/group-2027/",
-            "label": "ACM SIGCHI 官方会议日历",
-            "verifiedDate": "2026-10-28"
+            "label": "SIGCHI 会议日历",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
@@ -1026,15 +1220,15 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "限 SIGCHI 主办方日历中的会期、地点，会议网站无法直接读取。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
       "id": "iui",
       "detail": {
         "year": 2027,
-        "officialUrl": "https://iui.hosting.acm.org/2027/",
+        "officialUrl": "https://iui.acm.org/2027/",
         "event": {
           "start": "2027-02-08",
           "end": "2027-02-11",
@@ -1056,12 +1250,12 @@
               "status": "current",
               "note": "本届官方投稿说明引用的模板。"
             },
-            "note": "",
+            "note": "官方标注 AoE，未明确具体时刻，保留到日期。",
             "sources": [
               {
                 "url": "https://iui.acm.org/2027/call-for-papers/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullDeadlineDate": "2026-08-20",
@@ -1070,21 +1264,25 @@
           {
             "name": "Posters & Demos",
             "primary": false,
-            "fullDeadline": null,
             "abstractDeadline": null,
+            "fullDeadline": "2026-11-10T23:59:00-12:00",
             "timezone": "AoE (UTC−12)",
-            "submissionUrl": null,
-            "cfpUrl": "https://iui.hosting.acm.org/2027/",
-            "template": null,
-            "note": "",
+            "submissionUrl": "https://new.precisionconference.com/",
+            "cfpUrl": "https://iui.acm.org/2027/call-for-posters-demos/",
+            "template": {
+              "url": "https://iui.acm.org/2027/call-for-posters-demos/",
+              "year": 2027,
+              "status": "current",
+              "note": "本类别格式说明附 Word 和 LaTeX 入口。"
+            },
+            "note": "本类别单独明确为 23:59 AoE。",
             "sources": [
               {
-                "url": "https://iui.hosting.acm.org/2027/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "url": "https://iui.acm.org/2027/call-for-posters-demos/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
-            ],
-            "fullDeadlineDate": "2026-11-10"
+            ]
           }
         ],
         "acceptance": [
@@ -1147,7 +1345,7 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
@@ -1157,13 +1355,23 @@
           },
           {
             "url": "https://iui.acm.org/2027/call-for-papers/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://iui.acm.org/2027/",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://iui.acm.org/2027/call-for-posters-demos/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -1173,14 +1381,22 @@
           },
           {
             "url": "https://iui.acm.org/2027/call-for-papers/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://iui.acm.org/2027/",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://iui.acm.org/2027/call-for-posters-demos/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
           "exact-deadline-timezones",
-          "submission-portals",
-          "templates",
           "acceptance-2023",
           "attendance-2023",
           "acceptance-2024",
@@ -1189,67 +1405,87 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "会期、论文注册与全文日期和海报演示具体截止。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
       "id": "iss",
       "detail": {
-        "year": 2026,
-        "officialUrl": "https://iss.acm.org/2026/",
+        "year": 2027,
+        "officialUrl": "https://iss.acm.org/2027/",
         "event": {
-          "start": "2026-11-23",
-          "end": "2026-11-26",
-          "location": "Turin, Italy",
-          "source": "https://iss.acm.org/2026/"
+          "start": "2027-11-13",
+          "end": "2027-11-17",
+          "location": "Banff, Canada",
+          "source": "https://iss.acm.org/2027/"
         },
         "tracks": [
           {
-            "name": "PACMHCI Papers — Winter Round",
+            "name": "Papers — Round 1",
             "primary": true,
-            "fullDeadline": null,
             "abstractDeadline": null,
-            "timezone": "AoE",
+            "fullDeadline": null,
+            "timezone": "AoE (UTC−12)",
             "submissionUrl": null,
-            "cfpUrl": "https://iss.acm.org/2026/authors/papers/",
+            "cfpUrl": "https://iss.acm.org/2027/authors/papers/",
             "template": {
-              "url": "https://dl.acm.org/journal/pacmhci/submission-templates",
               "year": 2026,
-              "status": "current",
-              "note": "本届官方投稿说明引用的模板。"
+              "status": "fallback",
+              "url": "https://dl.acm.org/journal/pacmhci/submission-templates",
+              "note": "2027 届格式未确认。以下为 2026 届同类投稿模板，仅供排版参考。ACM 站点限制自动访问，当前链接可用性待确认。"
             },
-            "note": "官方可读 CFP 列出冬季和夏季审稿轮次，但日期表在静态文本中为空；不由第三方反填。投稿说明要求 PCS，但没有核得本届准确提交网址。",
+            "note": "官网列明 AoE 日期，未给具体钟点。",
             "sources": [
               {
-                "url": "https://iss.acm.org/2026/authors/papers/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "url": "https://iss.acm.org/2027/authors/papers/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              },
+              {
+                "url": "https://iss.acm.org/2027/",
+                "label": "投稿时间表",
+                "verifiedDate": "2026-12-19"
+              },
+              {
+                "url": "https://dl.acm.org/journal/pacmhci/submission-templates",
+                "label": "上届格式参考 · 2026"
               }
-            ]
+            ],
+            "fullDeadlineDate": "2027-02-18"
           },
           {
-            "name": "PACMHCI Papers — Summer Round",
+            "name": "Papers — Round 2",
             "primary": false,
-            "fullDeadline": null,
             "abstractDeadline": null,
-            "timezone": "AoE",
+            "fullDeadline": null,
+            "timezone": "AoE (UTC−12)",
             "submissionUrl": null,
-            "cfpUrl": "https://iss.acm.org/2026/authors/papers/",
+            "cfpUrl": "https://iss.acm.org/2027/authors/papers/",
             "template": {
-              "url": "https://dl.acm.org/journal/pacmhci/submission-templates",
               "year": 2026,
-              "status": "current",
-              "note": "本届官方投稿说明引用的模板。"
+              "status": "fallback",
+              "url": "https://dl.acm.org/journal/pacmhci/submission-templates",
+              "note": "2027 届格式未确认。以下为 2026 届同类投稿模板，仅供排版参考。ACM 站点限制自动访问，当前链接可用性待确认。"
             },
-            "note": "官方可读 CFP 列出冬季和夏季审稿轮次，但日期表在静态文本中为空；不由第三方反填。投稿说明要求 PCS，但没有核得本届准确提交网址。",
+            "note": "官网列明 AoE 日期，未给具体钟点。",
             "sources": [
               {
-                "url": "https://iss.acm.org/2026/authors/papers/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "url": "https://iss.acm.org/2027/authors/papers/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              },
+              {
+                "url": "https://iss.acm.org/2027/",
+                "label": "投稿时间表",
+                "verifiedDate": "2026-12-19"
+              },
+              {
+                "url": "https://dl.acm.org/journal/pacmhci/submission-templates",
+                "label": "上届格式参考 · 2026"
               }
-            ]
+            ],
+            "fullDeadlineDate": "2027-06-24"
           }
         ],
         "acceptance": [
@@ -1312,145 +1548,37 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
-            "url": "https://iss.acm.org/2026/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "url": "https://iss.acm.org/2027/",
+            "label": "投稿时间表",
+            "verifiedDate": "2026-12-19"
           },
           {
-            "url": "https://iss.acm.org/2026/authors/papers/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "url": "https://iss.acm.org/2027/authors/papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
-            "url": "https://iss.acm.org/2026/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "url": "https://iss.acm.org/2027/",
+            "label": "投稿时间表",
+            "verifiedDate": "2026-12-19"
           },
           {
-            "url": "https://iss.acm.org/2026/authors/papers/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "url": "https://iss.acm.org/2027/authors/papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
-          "exact-deadline-timezones",
-          "submission-portals",
-          "acceptance-2023",
-          "attendance-2023",
-          "acceptance-2024",
-          "attendance-2024",
-          "acceptance-2025",
-          "attendance-2025",
-          "best-papers-2025"
-        ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
-      }
-    },
-    {
-      "id": "ecscw",
-      "detail": {
-        "year": 2026,
-        "officialUrl": "https://ecscw.eusset.eu/2026",
-        "event": {
-          "start": "2026-06-29",
-          "end": "2026-07-03",
-          "location": "Munich, Germany",
-          "source": "https://ecscw.eusset.eu/2026"
-        },
-        "tracks": [],
-        "acceptance": [
-          {
-            "year": 2023,
-            "accepted": null,
-            "submitted": null,
-            "scope": "主论文；统计口径尚未核实",
-            "sources": [],
-            "note": "尚未核得官方整数投稿数与录用数；不从第三方百分比反推。"
-          },
-          {
-            "year": 2024,
-            "accepted": null,
-            "submitted": null,
-            "scope": "主论文；统计口径尚未核实",
-            "sources": [],
-            "note": "尚未核得官方整数投稿数与录用数；不从第三方百分比反推。"
-          },
-          {
-            "year": 2025,
-            "accepted": null,
-            "submitted": null,
-            "scope": "主论文；统计口径尚未核实",
-            "sources": [],
-            "note": "尚未核得官方整数投稿数与录用数；不从第三方百分比反推。"
-          }
-        ],
-        "attendance": [
-          {
-            "year": 2023,
-            "status": "unknown",
-            "summary": "尚未核实该届作者是否必须现场展示。",
-            "scope": "作者论文展示要求",
-            "sources": []
-          },
-          {
-            "year": 2024,
-            "status": "unknown",
-            "summary": "尚未核实该届作者是否必须现场展示。",
-            "scope": "作者论文展示要求",
-            "sources": []
-          },
-          {
-            "year": 2025,
-            "status": "unknown",
-            "summary": "尚未核实该届作者是否必须现场展示。",
-            "scope": "作者论文展示要求",
-            "sources": []
-          }
-        ],
-        "bestPapers": {
-          "year": 2025,
-          "items": [],
-          "source": null,
-          "note": "2025奖项尚待官方来源核实。"
-        },
-        "curatedPapers": {
-          "year": 2025,
-          "items": [],
-          "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
-        },
-        "verifiedDate": "2026-10-28",
-        "notes": [],
-        "sources": [
-          {
-            "url": "https://ecscw.eusset.eu/2026",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
-          }
-        ]
-      },
-      "audit": {
-        "checkedAt": "2026-10-28",
-        "status": "partial",
-        "officialSources": [
-          {
-            "url": "https://ecscw.eusset.eu/2026",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
-          }
-        ],
-        "missingFields": [
-          "tracks",
           "exact-deadline-timezones",
           "submission-portals",
           "templates",
@@ -1462,9 +1590,444 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
-      }
+        "checkedScope": "会期地点、官网 Important Dates 时间表列出的两轮投稿日期。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
+      },
+      "previousEditions": [
+        {
+          "year": 2026,
+          "officialUrl": "https://iss.acm.org/2026/",
+          "event": {
+            "start": "2026-11-23",
+            "end": "2026-11-26",
+            "location": "Turin, Italy",
+            "source": "https://iss.acm.org/2026/"
+          },
+          "sources": [
+            {
+              "url": "https://iss.acm.org/2026/",
+              "label": "会议官方页面",
+              "verifiedDate": "2026-10-28"
+            },
+            {
+              "url": "https://iss.acm.org/2026/authors/papers/",
+              "label": "会议官方页面",
+              "verifiedDate": "2026-10-28"
+            }
+          ],
+          "tracks": [
+            {
+              "name": "PACMHCI Papers — Winter Round",
+              "primary": true,
+              "fullDeadline": null,
+              "abstractDeadline": null,
+              "timezone": "AoE",
+              "submissionUrl": null,
+              "cfpUrl": "https://iss.acm.org/2026/authors/papers/",
+              "template": {
+                "url": "https://dl.acm.org/journal/pacmhci/submission-templates",
+                "year": 2026,
+                "status": "current",
+                "note": "本届官方投稿说明引用的模板。"
+              },
+              "note": "官方可读 CFP 列出冬季和夏季审稿轮次，但日期表在静态文本中为空；不由第三方反填。投稿说明要求 PCS，但没有核得本届准确提交网址。",
+              "sources": [
+                {
+                  "url": "https://iss.acm.org/2026/authors/papers/",
+                  "label": "会议官方页面",
+                  "verifiedDate": "2026-10-28"
+                }
+              ]
+            },
+            {
+              "name": "PACMHCI Papers — Summer Round",
+              "primary": false,
+              "fullDeadline": null,
+              "abstractDeadline": null,
+              "timezone": "AoE",
+              "submissionUrl": null,
+              "cfpUrl": "https://iss.acm.org/2026/authors/papers/",
+              "template": {
+                "url": "https://dl.acm.org/journal/pacmhci/submission-templates",
+                "year": 2026,
+                "status": "current",
+                "note": "本届官方投稿说明引用的模板。"
+              },
+              "note": "官方可读 CFP 列出冬季和夏季审稿轮次，但日期表在静态文本中为空；不由第三方反填。投稿说明要求 PCS，但没有核得本届准确提交网址。",
+              "sources": [
+                {
+                  "url": "https://iss.acm.org/2026/authors/papers/",
+                  "label": "会议官方页面",
+                  "verifiedDate": "2026-10-28"
+                }
+              ]
+            }
+          ],
+          "notes": [],
+          "verifiedDate": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "id": "ecscw",
+      "detail": {
+        "year": 2027,
+        "officialUrl": "https://ecscw.eusset.eu/2027/",
+        "event": {
+          "start": "2027-07-05",
+          "end": "2027-07-09",
+          "location": "Limassol, Cyprus",
+          "source": "https://ecscw.eusset.eu/2027/"
+        },
+        "tracks": [
+          {
+            "name": "Conference Papers",
+            "primary": true,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-02-24T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://easychair.org/conferences/?conf=ecscw2027",
+            "cfpUrl": "https://ecscw.eusset.eu/2027/submissions/conference-papers/",
+            "template": {
+              "url": "https://ecscw.eusset.eu/2027/submissions/template/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "登录 EasyChair 后选择对应类别。",
+            "sources": [
+              {
+                "url": "https://ecscw.eusset.eu/2027/submissions/conference-papers/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Exploratory Papers",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-03-03T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://easychair.org/conferences/?conf=ecscw2027",
+            "cfpUrl": "https://ecscw.eusset.eu/2027/submissions/exploratory-papers/",
+            "template": {
+              "url": "https://ecscw.eusset.eu/2027/submissions/template/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "登录 EasyChair 后选择对应类别。",
+            "sources": [
+              {
+                "url": "https://ecscw.eusset.eu/2027/submissions/exploratory-papers/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Workshop Proposals",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-03-10T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://easychair.org/conferences/?conf=ecscw2027",
+            "cfpUrl": "https://ecscw.eusset.eu/2027/submissions/workshops/",
+            "template": {
+              "url": "https://ecscw.eusset.eu/2027/submissions/template/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "工作坊组织提案，不是各工作坊论文截止。",
+            "sources": [
+              {
+                "url": "https://ecscw.eusset.eu/2027/submissions/workshops/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Masterclasses",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-03-10T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://easychair.org/conferences/?conf=ecscw2027",
+            "cfpUrl": "https://ecscw.eusset.eu/2027/submissions/masterclasses/",
+            "template": {
+              "url": "https://ecscw.eusset.eu/2027/submissions/template/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "登录 EasyChair 后选择对应类别。",
+            "sources": [
+              {
+                "url": "https://ecscw.eusset.eu/2027/submissions/masterclasses/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Posters & Demos",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-03-17T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://easychair.org/conferences/?conf=ecscw2027",
+            "cfpUrl": "https://ecscw.eusset.eu/2027/submissions/posters-and-demos/",
+            "template": {
+              "url": "https://ecscw.eusset.eu/2027/submissions/template/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "登录 EasyChair 后选择对应类别。",
+            "sources": [
+              {
+                "url": "https://ecscw.eusset.eu/2027/submissions/posters-and-demos/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Panels",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-03-17T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://easychair.org/conferences/?conf=ecscw2027",
+            "cfpUrl": "https://ecscw.eusset.eu/2027/submissions/panels/",
+            "template": {
+              "url": "https://ecscw.eusset.eu/2027/submissions/template/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "登录 EasyChair 后选择对应类别。",
+            "sources": [
+              {
+                "url": "https://ecscw.eusset.eu/2027/submissions/panels/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Doctoral Colloquium",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-03-24T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://easychair.org/conferences/?conf=ecscw2027",
+            "cfpUrl": "https://ecscw.eusset.eu/2027/submissions/doctoral-colloquium/",
+            "template": {
+              "url": "https://ecscw.eusset.eu/2027/submissions/template/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "登录 EasyChair 后选择对应类别。",
+            "sources": [
+              {
+                "url": "https://ecscw.eusset.eu/2027/submissions/doctoral-colloquium/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          }
+        ],
+        "acceptance": [
+          {
+            "year": 2023,
+            "accepted": null,
+            "submitted": null,
+            "scope": "主论文；统计口径尚未核实",
+            "sources": [],
+            "note": "尚未核得官方整数投稿数与录用数；不从第三方百分比反推。"
+          },
+          {
+            "year": 2024,
+            "accepted": null,
+            "submitted": null,
+            "scope": "主论文；统计口径尚未核实",
+            "sources": [],
+            "note": "尚未核得官方整数投稿数与录用数；不从第三方百分比反推。"
+          },
+          {
+            "year": 2025,
+            "accepted": null,
+            "submitted": null,
+            "scope": "主论文；统计口径尚未核实",
+            "sources": [],
+            "note": "尚未核得官方整数投稿数与录用数；不从第三方百分比反推。"
+          }
+        ],
+        "attendance": [
+          {
+            "year": 2023,
+            "status": "unknown",
+            "summary": "尚未核实该届作者是否必须现场展示。",
+            "scope": "作者论文展示要求",
+            "sources": []
+          },
+          {
+            "year": 2024,
+            "status": "unknown",
+            "summary": "尚未核实该届作者是否必须现场展示。",
+            "scope": "作者论文展示要求",
+            "sources": []
+          },
+          {
+            "year": 2025,
+            "status": "unknown",
+            "summary": "尚未核实该届作者是否必须现场展示。",
+            "scope": "作者论文展示要求",
+            "sources": []
+          }
+        ],
+        "bestPapers": {
+          "year": 2025,
+          "items": [],
+          "source": null,
+          "note": "2025奖项尚待官方来源核实。"
+        },
+        "curatedPapers": {
+          "year": 2025,
+          "items": [],
+          "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
+        },
+        "verifiedDate": "2026-12-19",
+        "notes": [
+          "官网预告投稿系统于 1 月 15 日开放。"
+        ],
+        "sources": [
+          {
+            "url": "https://ecscw.eusset.eu/2027/",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/conference-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/exploratory-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/workshops/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/masterclasses/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/posters-and-demos/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/panels/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/doctoral-colloquium/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          }
+        ]
+      },
+      "audit": {
+        "checkedAt": "2026-12-19",
+        "status": "partial",
+        "officialSources": [
+          {
+            "url": "https://ecscw.eusset.eu/2027/",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/conference-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/exploratory-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/workshops/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/masterclasses/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/posters-and-demos/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/panels/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://ecscw.eusset.eu/2027/submissions/doctoral-colloquium/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          }
+        ],
+        "missingFields": [
+          "acceptance-2023",
+          "attendance-2023",
+          "acceptance-2024",
+          "attendance-2024",
+          "acceptance-2025",
+          "attendance-2025",
+          "best-papers-2025"
+        ],
+        "checkedScope": "2027 会期、会址及 7 个独立类别的 EasyChair 入口和截止。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
+      },
+      "previousEditions": [
+        {
+          "year": 2026,
+          "officialUrl": "https://ecscw.eusset.eu/2026",
+          "event": {
+            "start": "2026-06-29",
+            "end": "2026-07-03",
+            "location": "Munich, Germany",
+            "source": "https://ecscw.eusset.eu/2026"
+          },
+          "sources": [
+            {
+              "url": "https://ecscw.eusset.eu/2026",
+              "label": "会议官方页面",
+              "verifiedDate": "2026-10-28"
+            }
+          ],
+          "tracks": [],
+          "notes": [],
+          "verifiedDate": "2026-10-28"
+        }
+      ]
     },
     {
       "id": "percom",
@@ -1481,9 +2044,9 @@
           {
             "name": "Research",
             "primary": true,
-            "fullDeadline": null,
-            "abstractDeadline": null,
-            "timezone": "AoE",
+            "abstractDeadline": "2026-09-11T23:59:59-12:00",
+            "fullDeadline": "2026-09-18T23:59:59-12:00",
+            "timezone": "AoE (UTC−12)",
             "submissionUrl": "https://percom2027.hotcrp.com/",
             "cfpUrl": "https://percom.org/call-for-papers/",
             "template": {
@@ -1492,16 +2055,19 @@
               "status": "current",
               "note": "本届官方投稿说明引用的模板。"
             },
-            "note": "官方延长后的注册 9/11、全文 9/18；页面仅写 AoE，未写准确时刻，不补 23:59。",
+            "note": "HotCRP 公示登记为 9 月 12 日、投稿为 9 月 19 日 07:59:59 EDT，分别换算为 9 月 11 日、18 日 23:59:59 AoE。",
             "sources": [
+              {
+                "url": "https://percom2027.hotcrp.com/deadlines",
+                "label": "HotCRP 公开截止时刻",
+                "verifiedDate": "2026-12-19"
+              },
               {
                 "url": "https://percom.org/call-for-papers/",
                 "label": "会议官方页面",
                 "verifiedDate": "2026-10-28"
               }
-            ],
-            "fullDeadlineDate": "2026-09-18",
-            "abstractDeadlineDate": "2026-09-11"
+            ]
           }
         ],
         "acceptance": [
@@ -1578,7 +2144,7 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "官网当前届原则为现场会议，签证/健康等特殊原因可个案申请远程；该条不推定 2023–2025 历史政策。"
         ],
@@ -1602,11 +2168,16 @@
             "url": "https://percom.org/2024/",
             "label": "官方作者参会政策 / 会议报告",
             "verifiedDate": "2026-10-28"
+          },
+          {
+            "url": "https://percom2027.hotcrp.com/deadlines",
+            "label": "HotCRP 公开截止时刻",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -1628,18 +2199,22 @@
             "url": "https://percom.org/2024/",
             "label": "官方作者参会政策 / 会议报告",
             "verifiedDate": "2026-10-28"
+          },
+          {
+            "url": "https://percom2027.hotcrp.com/deadlines",
+            "label": "HotCRP 公开截止时刻",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
-          "exact-deadline-timezones",
           "acceptance-2023",
           "attendance-2023",
           "acceptance-2024",
           "acceptance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "HotCRP 公开截止页中登记与全文的准确时刻，官网其余信息保留原核验记录。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
@@ -1668,16 +2243,86 @@
               "status": "current",
               "note": "本届官方投稿说明引用的模板。"
             },
-            "note": "",
+            "note": "论文类别只标 AoE 及日期，不从工作坊等类别推断时刻。",
             "sources": [
               {
                 "url": "https://mobilehci.acm.org/2027/submission/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullDeadlineDate": "2027-02-17",
             "abstractDeadlineDate": "2027-02-10"
+          },
+          {
+            "name": "Late-Breaking Work & Posters",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/",
+            "cfpUrl": "https://mobilehci.acm.org/2027/late-breaking-work-posters/",
+            "template": {
+              "url": "https://mobilehci.acm.org/2027/late-breaking-work-posters/",
+              "year": 2027,
+              "status": "current",
+              "note": "ACM 单栏 Manuscript 格式。"
+            },
+            "note": "通过 PCS 提交，未核得具体钟点。",
+            "sources": [
+              {
+                "url": "https://mobilehci.acm.org/2027/late-breaking-work-posters/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ],
+            "fullDeadlineDate": "2027-06-24"
+          },
+          {
+            "name": "Workshop Proposals",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-03-31T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/",
+            "cfpUrl": "https://mobilehci.acm.org/2027/workshops/",
+            "template": {
+              "url": "https://www.acm.org/publications/proceedings-template",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "组织者提案，非会议论文。",
+            "sources": [
+              {
+                "url": "https://mobilehci.acm.org/2027/workshops/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Tutorial Proposals",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-05-31T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/",
+            "cfpUrl": "https://mobilehci.acm.org/2027/tutorials/",
+            "template": {
+              "url": "https://www.acm.org/publications/proceedings-template",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "组织者提案，非会议论文。",
+            "sources": [
+              {
+                "url": "https://mobilehci.acm.org/2027/tutorials/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
           }
         ],
         "acceptance": [
@@ -1740,34 +2385,64 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://mobilehci.acm.org/2027/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://mobilehci.acm.org/2027/submission/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://mobilehci.acm.org/2027/late-breaking-work-posters/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://mobilehci.acm.org/2027/workshops/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://mobilehci.acm.org/2027/tutorials/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://mobilehci.acm.org/2027/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://mobilehci.acm.org/2027/submission/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://mobilehci.acm.org/2027/late-breaking-work-posters/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://mobilehci.acm.org/2027/workshops/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://mobilehci.acm.org/2027/tutorials/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
@@ -1780,8 +2455,8 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "核对会议日期、论文注册和投稿、海报、工作坊和教程提案。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
@@ -1814,8 +2489,8 @@
             "sources": [
               {
                 "url": "https://www.icwsm.org/2027/submit/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullTimezone": "AoE"
@@ -1838,8 +2513,8 @@
             "sources": [
               {
                 "url": "https://www.icwsm.org/2027/submit/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullTimezone": "AoE"
@@ -1862,8 +2537,8 @@
             "sources": [
               {
                 "url": "https://www.icwsm.org/2027/submit/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullTimezone": "AoE"
@@ -1886,11 +2561,57 @@
             "sources": [
               {
                 "url": "https://www.icwsm.org/2027/submit/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullTimezone": "AoE"
+          },
+          {
+            "name": "Workshop Proposals",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-01-22T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": null,
+            "cfpUrl": "https://www.icwsm.org/2027/submit/",
+            "template": {
+              "url": "https://www.icwsm.org/2027/submit/",
+              "year": 2027,
+              "status": "current",
+              "note": "请按本类别的提案内容和模板要求准备 PDF。"
+            },
+            "note": "仅收组织者提案，通过 workshops@icwsm.org 提交单个 PDF，不通过 PCS。",
+            "sources": [
+              {
+                "url": "https://www.icwsm.org/2027/submit/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Tutorial Proposals",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-01-22T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": null,
+            "cfpUrl": "https://www.icwsm.org/2027/submit/",
+            "template": {
+              "url": "https://www.icwsm.org/2027/submit/",
+              "year": 2027,
+              "status": "current",
+              "note": "请按本类别的提案内容和模板要求准备 PDF。"
+            },
+            "note": "仅收组织者提案，通过 tutorials@icwsm.org 提交单个 PDF，不通过 PCS。",
+            "sources": [
+              {
+                "url": "https://www.icwsm.org/2027/submit/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
           }
         ],
         "acceptance": [
@@ -1953,40 +2674,51 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "不同类型与轮次按官方 Submit 页面列出；2027 届举办日期仍未核实。"
         ],
         "sources": [
           {
             "url": "https://www.icwsm.org/2027/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://www.icwsm.org/2027/submit/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.icwsm.org/2027/schedule/",
+            "label": "会议日程公告",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://www.icwsm.org/2027/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://www.icwsm.org/2027/submit/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.icwsm.org/2027/schedule/",
+            "label": "会议日程公告",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
           "event-dates",
+          "submission-portals",
           "acceptance-2023",
           "attendance-2023",
           "acceptance-2024",
@@ -1995,8 +2727,8 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "三轮论文、海报/演示/数据集、工作坊和教程提案的截止日期与提交通道。尚未核实会议日期。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
@@ -2025,16 +2757,113 @@
               "status": "current",
               "note": "本届官方投稿说明引用的模板。"
             },
-            "note": "官方说明所有截止按 AoE，但本次读取未发现明确钟点；只展示日期，不补 23:59。Pictorials 的独立说明仍待核验。",
+            "note": "官方仅写 AoE，未核得具体时刻。标题、摘要、作者及元数据须提前登记。",
             "sources": [
               {
                 "url": "https://dis.acm.org/2027/call-for-papers/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullDeadlineDate": "2027-01-18",
             "abstractDeadlineDate": "2027-01-11"
+          },
+          {
+            "name": "Pictorials",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/submissions",
+            "cfpUrl": "https://dis.acm.org/2027/pictorials/",
+            "template": {
+              "url": "https://dis.acm.org/2027/pictorials/",
+              "year": 2027,
+              "status": "current",
+              "note": "本届提供 InDesign、Word 和 PowerPoint 三种专用模板。"
+            },
+            "note": "提前登记标题和摘要，正文不超过 12 页，不计参考文献。",
+            "sources": [
+              {
+                "url": "https://dis.acm.org/2027/pictorials/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ],
+            "abstractDeadlineDate": "2027-01-11",
+            "fullDeadlineDate": "2027-01-18"
+          },
+          {
+            "name": "Interactivity & Arts",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": null,
+            "submissionUrl": "https://new.precisionconference.com/",
+            "cfpUrl": "https://dis.acm.org/2027/interactivity-arts/",
+            "template": {
+              "url": "https://www.acm.org/publications/authors/submissions",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "通过 PCS 提交，单栏最多 6 页，含参考文献。",
+            "sources": [
+              {
+                "url": "https://dis.acm.org/2027/interactivity-arts/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ],
+            "fullDeadlineDate": "2027-02-19"
+          },
+          {
+            "name": "Workshop Proposals",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": null,
+            "submissionUrl": "https://new.precisionconference.com/user/login",
+            "cfpUrl": "https://dis.acm.org/2027/workshops/",
+            "template": {
+              "url": "https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "工作坊组织提案，非各工作坊论文。",
+            "sources": [
+              {
+                "url": "https://dis.acm.org/2027/workshops/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ],
+            "fullDeadlineDate": "2027-02-01"
+          },
+          {
+            "name": "Doctoral Consortium",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": null,
+            "submissionUrl": "https://new.precisionconference.com/",
+            "cfpUrl": "https://dis.acm.org/2027/dis-doctoral-consortium/",
+            "template": {
+              "url": "https://dis.acm.org/2027/dis-doctoral-consortium/",
+              "year": 2027,
+              "status": "current",
+              "note": "扩展摘要和 Pictorial 均有相应模板。"
+            },
+            "note": "面向博士生，按征稿说明提交扩展摘要或 Pictorial。",
+            "sources": [
+              {
+                "url": "https://dis.acm.org/2027/dis-doctoral-consortium/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ],
+            "fullDeadlineDate": "2027-02-19"
           }
         ],
         "acceptance": [
@@ -2097,36 +2926,76 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
-          "本次已核对 Papers CFP；未把当前届可线上展示规则回填为 2023–2025 的参会政策。"
+          "全会为 6 月 28 日至 7 月 2 日，含 28–29 日工作坊。线上展示另于 6 月 21–25 日举行。"
         ],
         "sources": [
           {
             "url": "https://dis.acm.org/2027/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://dis.acm.org/2027/call-for-papers/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://dis.acm.org/2027/pictorials/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://dis.acm.org/2027/interactivity-arts/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://dis.acm.org/2027/workshops/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://dis.acm.org/2027/dis-doctoral-consortium/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://dis.acm.org/2027/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://dis.acm.org/2027/call-for-papers/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://dis.acm.org/2027/pictorials/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://dis.acm.org/2027/interactivity-arts/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://dis.acm.org/2027/workshops/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://dis.acm.org/2027/dis-doctoral-consortium/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
@@ -2139,22 +3008,50 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "全会日期、五个类别的投稿日期与入口、独立 Pictorials 格式。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
       "id": "icmi",
       "detail": {
-        "year": 2026,
-        "officialUrl": "https://icmi.acm.org/2026/",
+        "year": 2027,
+        "officialUrl": "https://icmi.acm.org/2027/",
         "event": {
-          "start": "2026-10-05",
-          "end": "2026-10-09",
-          "location": "Napoli, Italy",
-          "source": "https://icmi.acm.org/2026/"
+          "start": "2027-10-05",
+          "end": "2027-10-07",
+          "location": "OST, Rapperswil-Jona, Switzerland",
+          "source": "https://icmi.acm.org/2027/"
         },
-        "tracks": [],
+        "tracks": [
+          {
+            "name": "Main Conference",
+            "primary": true,
+            "abstractDeadline": "2027-04-12T23:59:00-12:00",
+            "fullDeadline": "2027-04-22T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": null,
+            "cfpUrl": "https://icmi.acm.org/2027/important-dates/",
+            "template": {
+              "url": "https://icmi.acm.org/2026/guidelines/",
+              "year": 2026,
+              "status": "fallback",
+              "note": "2027 届格式待公布。仅供参考的 2026 届 ACM 双栏匿名格式。"
+            },
+            "note": "7 月 22 日为录用后的终稿提交。",
+            "sources": [
+              {
+                "url": "https://icmi.acm.org/2027/important-dates/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              },
+              {
+                "url": "https://icmi.acm.org/2026/guidelines/",
+                "label": "上一届模板或格式说明"
+              }
+            ]
+          }
+        ],
         "acceptance": [
           {
             "year": 2023,
@@ -2215,29 +3112,43 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
-        "notes": [],
+        "verifiedDate": "2026-12-19",
+        "notes": [
+          "10 月 4–8 日为全会，4 日和 8 日举办 Workshops、Tutorials 和 Grand Challenges，主会为 5–7 日。"
+        ],
         "sources": [
           {
-            "url": "https://icmi.acm.org/2026/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "url": "https://icmi.acm.org/2027/",
+            "label": "大会地点与会期",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://icmi.acm.org/2027/important-dates/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
-            "url": "https://icmi.acm.org/2026/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "url": "https://icmi.acm.org/2027/",
+            "label": "大会地点与会期",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://icmi.acm.org/2027/important-dates/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://icmi.acm.org/2026/guidelines/",
+            "label": "上届格式参考"
           }
         ],
         "missingFields": [
-          "tracks",
-          "exact-deadline-timezones",
           "submission-portals",
           "templates",
           "acceptance-2023",
@@ -2248,61 +3159,44 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
-      }
+        "checkedScope": "大会及主会日期、场地、主会议摘要和全文的 23:59 AoE 时刻。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。 2027 届格式待公布。仅供参考的 2026 届 ACM 双栏匿名格式。"
+      },
+      "previousEditions": [
+        {
+          "year": 2026,
+          "officialUrl": "https://icmi.acm.org/2026/",
+          "event": {
+            "start": "2026-10-05",
+            "end": "2026-10-09",
+            "location": "Napoli, Italy",
+            "source": "https://icmi.acm.org/2026/"
+          },
+          "sources": [
+            {
+              "url": "https://icmi.acm.org/2026/",
+              "label": "会议官方页面",
+              "verifiedDate": "2026-10-28"
+            }
+          ],
+          "tracks": [],
+          "notes": [],
+          "verifiedDate": "2026-10-28"
+        }
+      ]
     },
     {
       "id": "assets",
       "detail": {
-        "year": 2026,
-        "officialUrl": "https://assets26.sigaccess.org/",
+        "year": 2027,
+        "officialUrl": "https://assets27.sigaccess.org/",
         "event": {
-          "start": "2026-10-25",
-          "end": "2026-10-28",
-          "location": "Porto, Portugal",
-          "source": "https://assets26.sigaccess.org/"
+          "start": "2027-10-24",
+          "end": "2027-10-27",
+          "location": "Tokyo, Japan",
+          "source": "https://assets27.sigaccess.org/"
         },
-        "tracks": [
-          {
-            "name": "Technical Papers",
-            "primary": true,
-            "fullDeadline": "2026-04-22T23:59:00-12:00",
-            "abstractDeadline": null,
-            "timezone": "AoE (UTC−12)",
-            "submissionUrl": null,
-            "cfpUrl": "https://assets26.sigaccess.org/call_for_papers.html",
-            "template": null,
-            "note": "",
-            "sources": [
-              {
-                "url": "https://assets26.sigaccess.org/call_for_papers.html",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
-              }
-            ],
-            "fullTimezone": "AoE (UTC−12)"
-          },
-          {
-            "name": "Posters and Demonstrations",
-            "primary": false,
-            "fullDeadline": "2026-07-01T23:59:00-12:00",
-            "abstractDeadline": null,
-            "timezone": "AoE (UTC−12)",
-            "submissionUrl": null,
-            "cfpUrl": "https://assets26.sigaccess.org/call_for_papers.html",
-            "template": null,
-            "note": "",
-            "sources": [
-              {
-                "url": "https://assets26.sigaccess.org/call_for_papers.html",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
-              }
-            ],
-            "fullTimezone": "AoE (UTC−12)"
-          }
-        ],
+        "tracks": [],
         "acceptance": [
           {
             "year": 2023,
@@ -2425,57 +3319,31 @@
           ],
           "selectionNote": "收录官方 Best Paper 与 Best Student Paper；不把 2009 年论文的 2025 Impact Award 当作 2025 新论文。"
         },
-        "verifiedDate": "2026-10-28",
-        "notes": [],
+        "verifiedDate": "2026-12-19",
+        "notes": [
+          "2027 官网已公布会期，尚未核实本届论文截止与专用入口。"
+        ],
         "sources": [
           {
-            "url": "https://assets26.sigaccess.org/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://assets25.sigaccess.org/registration.html",
-            "label": "官方作者参会政策 / 会议报告",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://assets26.sigaccess.org/call_for_papers.html",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://assets25.sigaccess.org/",
-            "label": "2025 官方奖项 / 会议前言",
-            "verifiedDate": "2026-10-28"
+            "url": "https://assets27.sigaccess.org/",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
-            "url": "https://assets26.sigaccess.org/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://assets25.sigaccess.org/registration.html",
-            "label": "官方作者参会政策 / 会议报告",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://assets26.sigaccess.org/call_for_papers.html",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
-          },
-          {
-            "url": "https://assets25.sigaccess.org/",
-            "label": "2025 官方奖项 / 会议前言",
-            "verifiedDate": "2026-10-28"
+            "url": "https://assets27.sigaccess.org/",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
+          "tracks",
+          "exact-deadline-timezones",
           "submission-portals",
           "templates",
           "acceptance-2023",
@@ -2484,9 +3352,85 @@
           "attendance-2024",
           "2025-oral-spotlight-topic-supplement"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
-      }
+        "checkedScope": "2027 官网、会期和场地。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
+      },
+      "previousEditions": [
+        {
+          "year": 2026,
+          "officialUrl": "https://assets26.sigaccess.org/",
+          "event": {
+            "start": "2026-10-25",
+            "end": "2026-10-28",
+            "location": "Porto, Portugal",
+            "source": "https://assets26.sigaccess.org/"
+          },
+          "sources": [
+            {
+              "url": "https://assets26.sigaccess.org/",
+              "label": "会议官方页面",
+              "verifiedDate": "2026-10-28"
+            },
+            {
+              "url": "https://assets25.sigaccess.org/registration.html",
+              "label": "官方作者参会政策 / 会议报告",
+              "verifiedDate": "2026-10-28"
+            },
+            {
+              "url": "https://assets26.sigaccess.org/call_for_papers.html",
+              "label": "会议官方页面",
+              "verifiedDate": "2026-10-28"
+            },
+            {
+              "url": "https://assets25.sigaccess.org/",
+              "label": "2025 官方奖项 / 会议前言",
+              "verifiedDate": "2026-10-28"
+            }
+          ],
+          "tracks": [
+            {
+              "name": "Technical Papers",
+              "primary": true,
+              "fullDeadline": "2026-04-22T23:59:00-12:00",
+              "abstractDeadline": null,
+              "timezone": "AoE (UTC−12)",
+              "submissionUrl": null,
+              "cfpUrl": "https://assets26.sigaccess.org/call_for_papers.html",
+              "template": null,
+              "note": "",
+              "sources": [
+                {
+                  "url": "https://assets26.sigaccess.org/call_for_papers.html",
+                  "label": "会议官方页面",
+                  "verifiedDate": "2026-10-28"
+                }
+              ],
+              "fullTimezone": "AoE (UTC−12)"
+            },
+            {
+              "name": "Posters and Demonstrations",
+              "primary": false,
+              "fullDeadline": "2026-07-01T23:59:00-12:00",
+              "abstractDeadline": null,
+              "timezone": "AoE (UTC−12)",
+              "submissionUrl": null,
+              "cfpUrl": "https://assets26.sigaccess.org/call_for_papers.html",
+              "template": null,
+              "note": "",
+              "sources": [
+                {
+                  "url": "https://assets26.sigaccess.org/call_for_papers.html",
+                  "label": "会议官方页面",
+                  "verifiedDate": "2026-10-28"
+                }
+              ],
+              "fullTimezone": "AoE (UTC−12)"
+            }
+          ],
+          "notes": [],
+          "verifiedDate": "2026-10-28"
+        }
+      ]
     },
     {
       "id": "gi",
@@ -2514,12 +3458,12 @@
               "status": "current",
               "note": "本届为单盲，双栏sigconf/screen；不应套用其他会议匿名设置。"
             },
-            "note": "",
+            "note": "本届为单轮投稿，4 月 16 日为修改截止。",
             "sources": [
               {
                 "url": "https://conferences.graphicsinterface.org/2027/submissions/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullTimezone": "AoE (UTC−12)"
@@ -2585,34 +3529,34 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://conferences.graphicsinterface.org/2027",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://conferences.graphicsinterface.org/2027/submissions/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://conferences.graphicsinterface.org/2027",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://conferences.graphicsinterface.org/2027/submissions/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
@@ -2624,8 +3568,8 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "核对会期和地点、单轮论文精确截止、投稿系统和模板格式。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
@@ -2639,7 +3583,78 @@
           "location": "Rende, Calabria, Italy",
           "source": "https://swc-ieee-2026.github.io/uic/"
         },
-        "tracks": [],
+        "tracks": [
+          {
+            "name": "Full Papers",
+            "primary": true,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": null,
+            "submissionUrl": "https://conferences.sparcly.ai/SP/SWC2026",
+            "cfpUrl": "https://swc-ieee-2026.github.io/uic/",
+            "template": {
+              "url": "https://www.ieee.org/conferences/publishing/templates",
+              "year": 2026,
+              "status": "current",
+              "note": "大会指定 IEEE 格式。"
+            },
+            "note": "6 页，联会投稿选择 UIC。",
+            "sources": [
+              {
+                "url": "https://swc-ieee-2026.github.io/uic/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ],
+            "fullDeadlineDate": "2026-05-31"
+          },
+          {
+            "name": "Short Papers",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": null,
+            "submissionUrl": "https://conferences.sparcly.ai/SP/SWC2026",
+            "cfpUrl": "https://swc-ieee-2026.github.io/uic/",
+            "template": {
+              "url": "https://www.ieee.org/conferences/publishing/templates",
+              "year": 2026,
+              "status": "current",
+              "note": "大会指定 IEEE 格式。"
+            },
+            "note": "4 页，官网仅单独列出 Full Paper Submission 时间。",
+            "sources": [
+              {
+                "url": "https://swc-ieee-2026.github.io/uic/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Poster & Demo Papers",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": null,
+            "submissionUrl": "https://conferences.sparcly.ai/SP/SWC2026",
+            "cfpUrl": "https://swc-ieee-2026.github.io/uic/",
+            "template": {
+              "url": "https://www.ieee.org/conferences/publishing/templates",
+              "year": 2026,
+              "status": "current",
+              "note": "大会指定 IEEE 格式。"
+            },
+            "note": "2 页，本类别没有另行核实截止。",
+            "sources": [
+              {
+                "url": "https://swc-ieee-2026.github.io/uic/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          }
+        ],
         "acceptance": [
           {
             "year": 2023,
@@ -2700,31 +3715,28 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://swc-ieee-2026.github.io/uic/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://swc-ieee-2026.github.io/uic/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
-          "tracks",
           "exact-deadline-timezones",
-          "submission-portals",
-          "templates",
           "acceptance-2023",
           "attendance-2023",
           "acceptance-2024",
@@ -2733,8 +3745,8 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "2026 年会期、Full Paper 日期、联会系统与三类投稿规格。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
@@ -2746,46 +3758,49 @@
           "start": "2027-07-13",
           "end": "2027-07-16",
           "location": "Boston, Massachusetts, USA",
-          "source": "https://2027.worldhaptics.org/"
+          "source": "https://2027.worldhaptics.org/long-and-regular-papers/"
         },
         "tracks": [
           {
             "name": "Long and Regular Papers",
             "primary": true,
-            "fullDeadline": null,
-            "abstractDeadline": null,
-            "timezone": null,
-            "submissionUrl": null,
-            "cfpUrl": "https://2027.worldhaptics.org/",
-            "template": null,
-            "note": "官方将本表日期标为 tentative，可能调整；尚未给出准确时刻/时区。",
+            "abstractDeadline": "2027-01-29T23:59:00-12:00",
+            "fullDeadline": "2027-02-05T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/whc27a/",
+            "cfpUrl": "https://2027.worldhaptics.org/long-and-regular-papers/",
+            "template": {
+              "url": "https://www.ieee.org/conferences/publishing/templates.html",
+              "year": 2027,
+              "status": "current",
+              "note": "本届征稿页所列模板或格式要求。"
+            },
+            "note": "本届新增强制标题与摘要登记，1 月 29 日为登记截止，2 月 5 日才是论文截止。",
             "sources": [
               {
-                "url": "https://2027.worldhaptics.org/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "url": "https://2027.worldhaptics.org/long-and-regular-papers/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
-            ],
-            "fullDeadlineDate": "2027-01-29"
+            ]
           },
           {
             "name": "Work-in-Progress Papers",
             "primary": false,
-            "fullDeadline": null,
             "abstractDeadline": null,
-            "timezone": null,
+            "fullDeadline": "2027-05-07T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
             "submissionUrl": null,
-            "cfpUrl": "https://2027.worldhaptics.org/",
+            "cfpUrl": "https://2027.worldhaptics.org/work-in-progress-papers/",
             "template": null,
-            "note": "官方暂定日期。",
+            "note": "按 WIP 征稿页采用 5 月 7 日，模板及提交方式待公布。",
             "sources": [
               {
-                "url": "https://2027.worldhaptics.org/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "url": "https://2027.worldhaptics.org/work-in-progress-papers/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
-            ],
-            "fullDeadlineDate": "2027-04-30"
+            ]
           }
         ],
         "acceptance": [
@@ -2848,28 +3863,47 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://2027.worldhaptics.org/",
             "label": "会议官方页面",
             "verifiedDate": "2026-10-28"
+          },
+          {
+            "url": "https://2027.worldhaptics.org/long-and-regular-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://2027.worldhaptics.org/work-in-progress-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://2027.worldhaptics.org/",
             "label": "会议官方页面",
             "verifiedDate": "2026-10-28"
+          },
+          {
+            "url": "https://2027.worldhaptics.org/long-and-regular-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://2027.worldhaptics.org/work-in-progress-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
-          "exact-deadline-timezones",
           "submission-portals",
           "templates",
           "acceptance-2023",
@@ -2880,8 +3914,8 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "长文和常规论文必交摘要、全文及 WIP 截止，以专属征稿页替代旧首页日历。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
@@ -2899,40 +3933,140 @@
           {
             "name": "Full Papers",
             "primary": true,
-            "fullDeadline": null,
-            "abstractDeadline": null,
-            "timezone": null,
-            "submissionUrl": null,
-            "cfpUrl": "https://interact2027.org/",
-            "template": null,
-            "note": "",
+            "abstractDeadline": "2027-01-25T23:59:00-12:00",
+            "fullDeadline": "2027-02-01T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/submissions",
+            "cfpUrl": "https://interact2027.org/full-papers/",
+            "template": {
+              "url": "https://link.springer.com/series/558/information-for-authors-and-editors",
+              "year": 2027,
+              "status": "current",
+              "note": "按 Springer LNCS 准备稿件。"
+            },
+            "note": "须提前在 PCS 登记题目、作者、摘要及分委员会。",
             "sources": [
               {
-                "url": "https://interact2027.org/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "url": "https://interact2027.org/full-papers/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
-            ],
-            "fullDeadlineDate": "2027-02-01"
+            ]
           },
           {
-            "name": "Short Papers / Other Tracks",
+            "name": "Short Papers",
             "primary": false,
-            "fullDeadline": null,
             "abstractDeadline": null,
-            "timezone": null,
-            "submissionUrl": null,
-            "cfpUrl": "https://interact2027.org/",
-            "template": null,
-            "note": "",
+            "fullDeadline": "2027-05-03T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/submissions",
+            "cfpUrl": "https://interact2027.org/short-papers/",
+            "template": {
+              "url": "https://link.springer.com/series/558/information-for-authors-and-editors",
+              "year": 2027,
+              "status": "current",
+              "note": "按 Springer LNCS 准备稿件。"
+            },
+            "note": "按本类别征稿页准备和提交。",
             "sources": [
               {
-                "url": "https://interact2027.org/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "url": "https://interact2027.org/short-papers/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
-            ],
-            "fullDeadlineDate": "2027-05-03"
+            ]
+          },
+          {
+            "name": "Posters",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-05-03T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/interact",
+            "cfpUrl": "https://interact2027.org/posters/",
+            "template": {
+              "url": "https://link.springer.com/series/558/information-for-authors-and-editors",
+              "year": 2027,
+              "status": "current",
+              "note": "按 Springer LNCS 准备稿件。"
+            },
+            "note": "按本类别征稿页准备和提交。",
+            "sources": [
+              {
+                "url": "https://interact2027.org/posters/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Workshop Proposals",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-02-01T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/submissions",
+            "cfpUrl": "https://interact2027.org/workshops/",
+            "template": {
+              "url": "https://link.springer.com/series/558/information-for-authors-and-editors",
+              "year": 2027,
+              "status": "current",
+              "note": "按 Springer LNCS 准备稿件。"
+            },
+            "note": "工作坊组织提案。",
+            "sources": [
+              {
+                "url": "https://interact2027.org/workshops/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Interactive Demonstrations",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-05-03T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/interact",
+            "cfpUrl": "https://interact2027.org/interactive-demonstrations/",
+            "template": {
+              "url": "https://link.springer.com/series/558/information-for-authors-and-editors",
+              "year": 2027,
+              "status": "current",
+              "note": "按 Springer LNCS 准备稿件。"
+            },
+            "note": "按本类别征稿页准备和提交。",
+            "sources": [
+              {
+                "url": "https://interact2027.org/interactive-demonstrations/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Doctoral Consortium",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2027-05-03T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/submissions",
+            "cfpUrl": "https://interact2027.org/doctoral-consortium/",
+            "template": {
+              "url": "https://link.springer.com/series/558/information-for-authors-and-editors",
+              "year": 2027,
+              "status": "current",
+              "note": "按 Springer LNCS 准备稿件。"
+            },
+            "note": "博士生论坛扩展摘要不收入会议论文集。",
+            "sources": [
+              {
+                "url": "https://interact2027.org/doctoral-consortium/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
           }
         ],
         "acceptance": [
@@ -2995,30 +4129,87 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://interact2027.org/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/full-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/short-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/posters/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/workshops/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/interactive-demonstrations/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/doctoral-consortium/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://interact2027.org/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/full-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/short-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/posters/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/workshops/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/interactive-demonstrations/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://interact2027.org/doctoral-consortium/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
-          "exact-deadline-timezones",
-          "submission-portals",
-          "templates",
           "acceptance-2023",
           "attendance-2023",
           "acceptance-2024",
@@ -3027,8 +4218,8 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "会期、六类投稿截止、PCS 入口和 LNCS 模板，补全 Full Papers 元数据登记。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
@@ -3040,7 +4231,7 @@
           "start": "2026-06-22",
           "end": "2026-06-25",
           "location": "Leonardo Royal Hotel, Brighton, United Kingdom",
-          "source": "https://idc.acm.org/2026/"
+          "source": "https://sigchi.org/events/idc-2026/"
         },
         "tracks": [],
         "acceptance": [
@@ -3115,7 +4306,7 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "2027 会议站返回 403 且未取得可靠当届日期；采用已核实的 2026 届。SIGCHI 日历中的旧主办机构描述可能沿用往年，本条只采用明确的 Event Time / Venue 字段。"
         ],
@@ -3127,8 +4318,8 @@
           },
           {
             "url": "https://sigchi.org/events/idc-2026/",
-            "label": "ACM SIGCHI 官方会议日历",
-            "verifiedDate": "2026-10-28"
+            "label": "SIGCHI 会议日历",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://idc.acm.org/2023/wp-content/uploads/2023/05/IDC-2023-Program-3-Compressed.pdf",
@@ -3143,7 +4334,7 @@
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
@@ -3153,8 +4344,8 @@
           },
           {
             "url": "https://sigchi.org/events/idc-2026/",
-            "label": "ACM SIGCHI 官方会议日历",
-            "verifiedDate": "2026-10-28"
+            "label": "SIGCHI 会议日历",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://idc.acm.org/2023/wp-content/uploads/2023/05/IDC-2023-Program-3-Compressed.pdf",
@@ -3178,8 +4369,8 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "限 SIGCHI 主办方日历中的会期、地点，会议网站无法直接读取。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
@@ -3212,8 +4403,8 @@
             "sources": [
               {
                 "url": "https://collaboratecom.eai-conferences.org/2026/call-for-papers/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullDeadlineDate": "2026-05-01"
@@ -3236,8 +4427,8 @@
             "sources": [
               {
                 "url": "https://collaboratecom.eai-conferences.org/2026/call-for-papers/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullDeadlineDate": "2026-08-17"
@@ -3321,13 +4512,13 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://collaboratecom.eai-conferences.org/2026/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://link.springer.com/book/10.1007/978-3-031-54531-3",
@@ -3346,19 +4537,19 @@
           },
           {
             "url": "https://collaboratecom.eai-conferences.org/2026/call-for-papers/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://collaboratecom.eai-conferences.org/2026/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
             "url": "https://link.springer.com/book/10.1007/978-3-031-54531-3",
@@ -3377,8 +4568,8 @@
           },
           {
             "url": "https://collaboratecom.eai-conferences.org/2026/call-for-papers/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
@@ -3388,20 +4579,20 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "2026 正常与 Late Track 投稿日期、会议日期和地点。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
       "id": "cscwd",
       "detail": {
         "year": 2027,
-        "officialUrl": "http://2027.cscwd.org",
+        "officialUrl": "https://cscwd2027.dailyeliteevents.com.au/",
         "event": {
           "start": "2027-05-26",
           "end": "2027-05-28",
           "location": "Brisbane, Australia (hybrid)",
-          "source": "http://2027.cscwd.org"
+          "source": "https://cscwd2027.dailyeliteevents.com.au/"
         },
         "tracks": [
           {
@@ -3411,14 +4602,19 @@
             "abstractDeadline": null,
             "timezone": null,
             "submissionUrl": "https://easychair.org/conferences/?conf=cscwd2027",
-            "cfpUrl": "http://2027.cscwd.org",
+            "cfpUrl": "https://cscwd2027.dailyeliteevents.com.au/",
             "template": null,
-            "note": "由10月31日延长至11月30日。",
+            "note": "官网延长至 11 月 30 日，EasyChair 公开页未显示钟点。",
             "sources": [
               {
                 "url": "http://2027.cscwd.org",
                 "label": "会议官方页面",
                 "verifiedDate": "2026-10-28"
+              },
+              {
+                "url": "https://cscwd2027.dailyeliteevents.com.au/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullDeadlineDate": "2026-11-30"
@@ -3484,24 +4680,34 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "http://2027.cscwd.org",
             "label": "会议官方页面",
             "verifiedDate": "2026-10-28"
+          },
+          {
+            "url": "https://cscwd2027.dailyeliteevents.com.au/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "http://2027.cscwd.org",
             "label": "会议官方页面",
             "verifiedDate": "2026-10-28"
+          },
+          {
+            "url": "https://cscwd2027.dailyeliteevents.com.au/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
@@ -3515,59 +4721,95 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "核实正式官网重定向、会期地点、EasyChair 与延期日期。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
       "id": "coopis",
       "detail": {
-        "year": 2026,
-        "officialUrl": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
+        "year": 2027,
+        "officialUrl": "https://coopis.scitevents.org/Home.aspx?y=2027",
         "event": {
-          "start": "2026-10-26",
-          "end": "2026-10-28",
-          "location": "ESEO campus, Angers, France",
-          "source": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026"
+          "start": "2027-10-24",
+          "end": "2027-10-26",
+          "location": "Porto, Portugal",
+          "source": "https://coopis.scitevents.org/IndustrialPartners.aspx?y=2027"
         },
         "tracks": [
           {
-            "name": "Regular Papers",
+            "name": "Regular / Position Papers",
             "primary": true,
-            "fullDeadline": null,
             "abstractDeadline": null,
+            "fullDeadline": null,
             "timezone": null,
             "submissionUrl": null,
-            "cfpUrl": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
+            "cfpUrl": "https://coopis.scitevents.org/CallForPapers.aspx?y=2027",
             "template": null,
-            "note": "",
+            "note": "官方页面公开索引出现 6 月 1 日和 7 月 1 日两个版本，未取得可复核的当前系统截止。建议按较早日期准备，提交前核对 PRIMORIS。",
             "sources": [
               {
-                "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2027",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              },
+              {
+                "url": "https://coopis.scitevents.org/CallforPapers.aspx?y=2027",
+                "label": "另一版官方征稿页",
+                "verifiedDate": "2026-12-19"
               }
             ],
-            "fullDeadlineDate": "2026-07-03"
+            "deadlineConflict": true,
+            "deadlineSourceLabel": "索引中的日程版本有差异，等待官方澄清",
+            "announcedFullDeadline": "2027-06-01 或 2027-07-01（待核验）"
           },
           {
-            "name": "Demos",
+            "name": "Abstracts — Presentation Only",
             "primary": false,
-            "fullDeadline": null,
             "abstractDeadline": null,
+            "fullDeadline": null,
             "timezone": null,
             "submissionUrl": null,
-            "cfpUrl": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
+            "cfpUrl": "https://coopis.scitevents.org/CallForPapers.aspx?y=2027",
             "template": null,
-            "note": "",
+            "note": "独立摘要展示类别，不收入会议论文集，并非普通论文注册。",
             "sources": [
               {
-                "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2027",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              },
+              {
+                "url": "https://coopis.scitevents.org/CallforPapers.aspx?y=2027",
+                "label": "另一版官方征稿页",
+                "verifiedDate": "2026-12-19"
               }
             ],
-            "fullDeadlineDate": "2026-09-14"
+            "abstractDeadlineDate": "2027-07-29"
+          },
+          {
+            "name": "Workshop / Special Session / Tutorial / Demo / Panel Proposals",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": null,
+            "submissionUrl": null,
+            "cfpUrl": "https://coopis.scitevents.org/CallForPapers.aspx?y=2027",
+            "template": null,
+            "note": "活动组织提案。",
+            "sources": [
+              {
+                "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2027",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              },
+              {
+                "url": "https://coopis.scitevents.org/CallforPapers.aspx?y=2027",
+                "label": "另一版官方征稿页",
+                "verifiedDate": "2026-12-19"
+              }
+            ],
+            "fullDeadlineDate": "2027-06-11"
           }
         ],
         "acceptance": [
@@ -3630,34 +4872,56 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
-        "notes": [],
+        "verifiedDate": "2026-12-19",
+        "notes": [
+          "官网存在不同版本的论文截止；检索可见公开页面，直接访问时返回服务器错误。"
+        ],
         "sources": [
           {
-            "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "url": "https://coopis.scitevents.org/IndustrialPartners.aspx?y=2027",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
-            "url": "https://coopisconference.org/",
-            "label": "会议系列官方指向当届网站",
-            "verifiedDate": "2026-10-28"
+            "url": "https://coopis.scitevents.org/Home.aspx?y=2027",
+            "label": "大会首页与早期时间表",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2027",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://coopis.scitevents.org/CallforPapers.aspx?y=2027",
+            "label": "另一版官方征稿页",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
-            "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "url": "https://coopis.scitevents.org/IndustrialPartners.aspx?y=2027",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
           },
           {
-            "url": "https://coopisconference.org/",
-            "label": "会议系列官方指向当届网站",
-            "verifiedDate": "2026-10-28"
+            "url": "https://coopis.scitevents.org/Home.aspx?y=2027",
+            "label": "大会首页与早期时间表",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2027",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://coopis.scitevents.org/CallforPapers.aspx?y=2027",
+            "label": "另一版官方征稿页",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
@@ -3672,40 +4936,135 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
-      }
+        "checkedScope": "主办方公开检索页中的会期与地点、两个版本征稿日期的差异，PRIMORIS 未独立核实。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
+      },
+      "previousEditions": [
+        {
+          "year": 2026,
+          "officialUrl": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
+          "event": {
+            "start": "2026-10-26",
+            "end": "2026-10-28",
+            "location": "ESEO campus, Angers, France",
+            "source": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026"
+          },
+          "sources": [
+            {
+              "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
+              "label": "会议官方页面",
+              "verifiedDate": "2026-10-28"
+            },
+            {
+              "url": "https://coopisconference.org/",
+              "label": "会议系列官方指向当届网站",
+              "verifiedDate": "2026-10-28"
+            }
+          ],
+          "tracks": [
+            {
+              "name": "Regular Papers",
+              "primary": true,
+              "fullDeadline": null,
+              "abstractDeadline": null,
+              "timezone": null,
+              "submissionUrl": null,
+              "cfpUrl": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
+              "template": null,
+              "note": "",
+              "sources": [
+                {
+                  "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
+                  "label": "会议官方页面",
+                  "verifiedDate": "2026-10-28"
+                }
+              ],
+              "fullDeadlineDate": "2026-07-03"
+            },
+            {
+              "name": "Demos",
+              "primary": false,
+              "fullDeadline": null,
+              "abstractDeadline": null,
+              "timezone": null,
+              "submissionUrl": null,
+              "cfpUrl": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
+              "template": null,
+              "note": "",
+              "sources": [
+                {
+                  "url": "https://coopis.scitevents.org/CallForPapers.aspx?y=2026",
+                  "label": "会议官方页面",
+                  "verifiedDate": "2026-10-28"
+                }
+              ],
+              "fullDeadlineDate": "2026-09-14"
+            }
+          ],
+          "notes": [],
+          "verifiedDate": "2026-10-28"
+        }
+      ]
     },
     {
       "id": "mobiquitous",
       "detail": {
-        "year": 2026,
-        "officialUrl": "https://mobiquitous.eai-conferences.org/2026/",
+        "year": 2027,
+        "officialUrl": "https://mobiquitous.eai-conferences.org/2027/",
         "event": {
-          "start": "2026-11-16",
-          "end": "2026-11-18",
-          "location": "Beppu, Japan",
-          "source": "https://mobiquitous.eai-conferences.org/2026/"
+          "start": "2027-06-25",
+          "end": "2027-06-27",
+          "location": "New York City, USA",
+          "source": "https://mobiquitous.eai-conferences.org/2027/"
         },
         "tracks": [
           {
-            "name": "Full Papers — Round 2",
+            "name": "Full Papers",
             "primary": true,
-            "fullDeadline": null,
             "abstractDeadline": null,
+            "fullDeadline": null,
             "timezone": null,
-            "submissionUrl": null,
-            "cfpUrl": "https://mobiquitous.eai-conferences.org/2026/",
-            "template": null,
-            "note": "",
+            "submissionUrl": "https://confyplus.eai.eu/newconfy/home/conferences/53891-track-5364/submit-paper",
+            "cfpUrl": "https://mobiquitous.eai-conferences.org/2027/call-for-papers/",
+            "template": {
+              "url": "https://help.eai-conferences.org/wp-content/uploads/sites/88/2021/04/Springer_Latex_Template.zip",
+              "year": 2027,
+              "status": "current",
+              "note": "本届 CFP 所列 Springer LNICST 格式。"
+            },
+            "note": "本届 CFP 中 Confy+ 专用链接指向会议 53891。页面另有其他编号的旧入口和 2024 Late Track，提交前请确认系统内届次。",
             "sources": [
               {
-                "url": "https://mobiquitous.eai-conferences.org/2026/",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "url": "https://mobiquitous.eai-conferences.org/2027/call-for-papers/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
-            "fullDeadlineDate": "2026-06-28"
+            "fullDeadlineDate": "2027-01-05"
+          },
+          {
+            "name": "Posters and Demos",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": null,
+            "timezone": null,
+            "submissionUrl": "https://confyplus.eai.eu/newconfy/home/conferences/53891-track-5365/submit-paper",
+            "cfpUrl": "https://mobiquitous.eai-conferences.org/2027/call-for-posters-and-demos/",
+            "template": {
+              "url": "https://help.eai-conferences.org/wp-content/uploads/sites/88/2021/04/Springer_Latex_Template.zip",
+              "year": 2027,
+              "status": "current",
+              "note": "本届 CFP 所列 Springer LNICST 格式。"
+            },
+            "note": "海报和演示论文单独提交，收录于不被索引的附录。",
+            "sources": [
+              {
+                "url": "https://mobiquitous.eai-conferences.org/2027/call-for-posters-and-demos/",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ],
+            "fullDeadlineDate": "2027-02-15"
           }
         ],
         "acceptance": [
@@ -3768,30 +5127,48 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
-            "url": "https://mobiquitous.eai-conferences.org/2026/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "url": "https://mobiquitous.eai-conferences.org/2027/",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://mobiquitous.eai-conferences.org/2027/call-for-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://mobiquitous.eai-conferences.org/2027/call-for-posters-and-demos/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
-            "url": "https://mobiquitous.eai-conferences.org/2026/",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "url": "https://mobiquitous.eai-conferences.org/2027/",
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://mobiquitous.eai-conferences.org/2027/call-for-papers/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://mobiquitous.eai-conferences.org/2027/call-for-posters-and-demos/",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
           "exact-deadline-timezones",
-          "submission-portals",
-          "templates",
           "acceptance-2023",
           "attendance-2023",
           "acceptance-2024",
@@ -3800,9 +5177,51 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
-      }
+        "checkedScope": "2027 年会期地点与主论文初投、海报和演示入口。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
+      },
+      "previousEditions": [
+        {
+          "year": 2026,
+          "officialUrl": "https://mobiquitous.eai-conferences.org/2026/",
+          "event": {
+            "start": "2026-11-16",
+            "end": "2026-11-18",
+            "location": "Beppu, Japan",
+            "source": "https://mobiquitous.eai-conferences.org/2026/"
+          },
+          "sources": [
+            {
+              "url": "https://mobiquitous.eai-conferences.org/2026/",
+              "label": "会议官方页面",
+              "verifiedDate": "2026-10-28"
+            }
+          ],
+          "tracks": [
+            {
+              "name": "Full Papers — Round 2",
+              "primary": true,
+              "fullDeadline": null,
+              "abstractDeadline": null,
+              "timezone": null,
+              "submissionUrl": null,
+              "cfpUrl": "https://mobiquitous.eai-conferences.org/2026/",
+              "template": null,
+              "note": "",
+              "sources": [
+                {
+                  "url": "https://mobiquitous.eai-conferences.org/2026/",
+                  "label": "会议官方页面",
+                  "verifiedDate": "2026-10-28"
+                }
+              ],
+              "fullDeadlineDate": "2026-06-28"
+            }
+          ],
+          "notes": [],
+          "verifiedDate": "2026-10-28"
+        }
+      ]
     },
     {
       "id": "avi",
@@ -3810,12 +5229,100 @@
         "year": 2026,
         "officialUrl": "https://www.unive.it/web/en/16541/conference",
         "event": {
-          "start": "2026-06-08",
+          "start": "2026-06-10",
           "end": "2026-06-12",
           "location": "Venice, Italy",
           "source": "https://www.unive.it/web/en/16541/conference"
         },
-        "tracks": [],
+        "tracks": [
+          {
+            "name": "Long and Short Research Papers",
+            "primary": true,
+            "abstractDeadline": "2026-01-18T23:59:00-12:00",
+            "fullDeadline": "2026-01-25T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://easychair.org/conferences?conf=avi2026",
+            "cfpUrl": "https://www.unive.it/web/en/16576/long-and-short-research-papers",
+            "template": {
+              "url": "https://www.acm.org/publications/authors/submissions",
+              "year": 2026,
+              "status": "current",
+              "note": "ACM 单栏投稿。"
+            },
+            "note": "长短论文共用登记与投稿时间。",
+            "sources": [
+              {
+                "url": "https://www.unive.it/web/en/16576/long-and-short-research-papers",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Interactive Experiences, Demos & Posters",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2026-03-09T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://easychair.org/conferences?conf=avi2026",
+            "cfpUrl": "https://www.unive.it/web/en/16575/interactive-experiences-demo-and-poster-papers",
+            "template": {
+              "url": "https://www.acm.org/publications/authors/submissions",
+              "year": 2026,
+              "status": "current",
+              "note": "ACM 单栏投稿。"
+            },
+            "note": "该类别要求署名。",
+            "sources": [
+              {
+                "url": "https://www.unive.it/web/en/16575/interactive-experiences-demo-and-poster-papers",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Doctoral Consortium",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2026-04-09T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://easychair.org/conferences?conf=avi2026",
+            "cfpUrl": "https://www.unive.it/web/en/16578/doctoral-consortium",
+            "template": {
+              "url": "https://www.unive.it/web/en/16578/doctoral-consortium",
+              "year": 2026,
+              "status": "current",
+              "note": "单栏研究摘要说明。"
+            },
+            "note": "延长后的截止。",
+            "sources": [
+              {
+                "url": "https://www.unive.it/web/en/16578/doctoral-consortium",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "name": "Workshop Proposals",
+            "primary": false,
+            "abstractDeadline": null,
+            "fullDeadline": "2025-12-14T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://forms.gle/v7gEKFchxAGzMJtj8",
+            "cfpUrl": "https://www.unive.it/web/en/16577/workshop-proposals",
+            "template": null,
+            "note": "仅工作坊提案。",
+            "sources": [
+              {
+                "url": "https://www.unive.it/web/en/16577/workshop-proposals",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          }
+        ],
         "acceptance": [
           {
             "year": 2023,
@@ -3876,32 +5383,69 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [
           "6 月 8–9 日为 workshops，主会议为 6 月 10–12 日。"
         ],
         "sources": [
           {
             "url": "https://www.unive.it/web/en/16541/conference",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.unive.it/web/en/16576/long-and-short-research-papers",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.unive.it/web/en/16575/interactive-experiences-demo-and-poster-papers",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.unive.it/web/en/16578/doctoral-consortium",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.unive.it/web/en/16577/workshop-proposals",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://www.unive.it/web/en/16541/conference",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "会议官网及日程",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.unive.it/web/en/16576/long-and-short-research-papers",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.unive.it/web/en/16575/interactive-experiences-demo-and-poster-papers",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.unive.it/web/en/16578/doctoral-consortium",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://www.unive.it/web/en/16577/workshop-proposals",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
-          "tracks",
-          "exact-deadline-timezones",
-          "submission-portals",
           "templates",
           "acceptance-2023",
           "attendance-2023",
@@ -3911,8 +5455,8 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "2026 会议与工作坊日期、四类投稿截止、EasyChair 与格式要求。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
@@ -3940,8 +5484,8 @@
             "sources": [
               {
                 "url": "https://www.crowdos.cn/GPC2026/home.html",
-                "label": "会议官方页面",
-                "verifiedDate": "2026-10-28"
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
               }
             ],
             "fullDeadlineDate": "2026-08-18"
@@ -4007,24 +5551,24 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://www.crowdos.cn/GPC2026/home.html",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://www.crowdos.cn/GPC2026/home.html",
-            "label": "会议官方页面",
-            "verifiedDate": "2026-10-28"
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
@@ -4039,8 +5583,8 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "以 2026 官方首页公开延期通告复核会期、城市和延长期。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     },
     {
@@ -4049,12 +5593,36 @@
         "year": 2026,
         "officialUrl": "https://icxr.net/2026/index.html",
         "event": {
-          "start": null,
-          "end": null,
-          "location": null,
-          "source": "https://icxr.net/2026/index.html"
+          "start": "2026-11-05",
+          "end": "2026-11-06",
+          "location": "广州南丰朗豪酒店，广东广州，中国",
+          "source": "https://icxr.net/2026/Registration.html"
         },
-        "tracks": [],
+        "tracks": [
+          {
+            "name": "Papers",
+            "primary": true,
+            "abstractDeadline": "2026-07-01T23:59:00-12:00",
+            "fullDeadline": "2026-07-07T23:59:00-12:00",
+            "timezone": "AoE (UTC−12)",
+            "submissionUrl": "https://new.precisionconference.com/icxr26a",
+            "cfpUrl": "https://icxr.net/2026/CallForPapers.html",
+            "template": {
+              "url": "https://resource-cms.springernature.com/springer-cms/rest/v1/content/19238648/data/v8",
+              "year": 2026,
+              "status": "current",
+              "note": "2026 会议页链接的 LNCS LaTeX 模板。"
+            },
+            "note": "9 月 19 日仅为修改稿提交。",
+            "sources": [
+              {
+                "url": "https://icxr.net/2026/CallForPapers.html",
+                "label": "官方征稿与投稿要求",
+                "verifiedDate": "2026-12-19"
+              }
+            ]
+          }
+        ],
         "acceptance": [
           {
             "year": 2023,
@@ -4115,33 +5683,47 @@
           "items": [],
           "note": "仅收录有官方获奖或oral/spotlight依据的论文；不足十篇不凑数。"
         },
-        "verifiedDate": "2026-10-28",
+        "verifiedDate": "2026-12-19",
         "notes": [],
         "sources": [
           {
             "url": "https://icxr.net/2026/index.html",
             "label": "会议官方页面",
             "verifiedDate": "2026-10-28"
+          },
+          {
+            "url": "https://icxr.net/2026/Registration.html",
+            "label": "注册页中的地点和日期",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://icxr.net/2026/CallForPapers.html",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ]
       },
       "audit": {
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-12-19",
         "status": "partial",
         "officialSources": [
           {
             "url": "https://icxr.net/2026/index.html",
             "label": "会议官方页面",
             "verifiedDate": "2026-10-28"
+          },
+          {
+            "url": "https://icxr.net/2026/Registration.html",
+            "label": "注册页中的地点和日期",
+            "verifiedDate": "2026-12-19"
+          },
+          {
+            "url": "https://icxr.net/2026/CallForPapers.html",
+            "label": "官方征稿与投稿要求",
+            "verifiedDate": "2026-12-19"
           }
         ],
         "missingFields": [
-          "event-dates",
-          "event-location",
-          "tracks",
-          "exact-deadline-timezones",
-          "submission-portals",
-          "templates",
           "acceptance-2023",
           "attendance-2023",
           "acceptance-2024",
@@ -4150,8 +5732,8 @@
           "attendance-2025",
           "best-papers-2025"
         ],
-        "checkedScope": "本条明确填入的届次、日期、Track、历史统计、作者政策与奖项均对应来源。未填字段仍待逐项核验；已核对主 Track 不表示独立 Track 已穷尽，空奖项不表示该届没有设奖。",
-        "note": "已人工核对以下官方页面；第三方目录仅用于发现URL，默认时区未采用。"
+        "checkedScope": "2026 注册页面的会场与日期、独立 CFP 的摘要全文、PCS 入口和 Springer 模板。",
+        "note": "本次仅更新上述范围。其余资料沿用原核验记录，未列出的投稿类别和未确认字段请查官网。"
       }
     }
   ]

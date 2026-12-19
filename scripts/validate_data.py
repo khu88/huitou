@@ -120,6 +120,11 @@ def validate_data(data):
             continue
         d = r['detail']; counts['details'] += 1
         assert isinstance(d['year'], int) and d['officialUrl'] and d['verifiedDate']
+        assert date.fromisoformat(d['verifiedDate']) <= date.fromisoformat(data['asOf'])
+        names = [t['name'].strip() for t in d['tracks']]
+        assert all(names) and len(set(names)) == len(names), f'{r["id"]}: missing or ambiguous track name'
+        if names:
+            assert sum(bool(t.get('primary')) for t in d['tracks']) == 1, f'{r["id"]}: ambiguous primary track'
         event = d.get('event', {})
         for key in ('start', 'end'):
             if event.get(key):
@@ -130,6 +135,9 @@ def validate_data(data):
         counts['eventLocations'] += bool(event.get('location'))
         for t in d['tracks']:
             counts['tracks'] += 1
+            if t.get('deadlineConflict'):
+                assert t.get('deadlineSourceLabel') and t.get('note'), f'{r["id"]}: unexplained conflict'
+                assert t.get('announcedAbstractDeadline') or t.get('announcedFullDeadline'), f'{r["id"]}: missing comparison date'
             counts['submissionLinks'] += bool(t.get('submissionUrl'))
             counts['templateLinks'] += bool((t.get('template') or {}).get('url'))
             dates = {}
@@ -213,8 +221,12 @@ def validate_data(data):
     www = next(c for c in rows if c['id'] == 'www')['detail']
     assert www['event']['start'] == '2027-05-12'
     demo = next(t for t in www['tracks'] if t['name'] == 'Demo Papers')
-    assert demo['fullDeadline'] == '2026-11-15T21:00:00Z' and demo['deadlineConflict']
+    assert demo['fullDeadline'] == '2026-11-17T13:00:00Z' and demo['deadlineConflict']
+    assert demo['announcedFullDeadline'] == '2026-11-16T23:59:00-12:00'
     assert demo['fullTimezone'] == 'UTC'
+    tutorial = next(t for t in www['tracks'] if t['name'] == 'Tutorial Proposals')
+    assert tutorial['fullDeadline'] == '2027-01-05T10:59:00Z' and tutorial['deadlineConflict']
+    assert tutorial['announcedFullDeadline'] == '2027-01-04T23:59:00-12:00'
     short = next(t for t in www['tracks'] if t['name'] == 'Short Papers')
     assert short['abstractTimezone'] == 'UTC' and short['fullTimezone'] == 'AoE (UTC−12)'
     counts.update(validate_rankings(data))
